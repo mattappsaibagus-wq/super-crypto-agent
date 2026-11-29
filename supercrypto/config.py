@@ -32,8 +32,10 @@ COINGECKO_GLOBAL = "https://api.coingecko.com/api/v3/global"
 COINGECKO_MARKETS = "https://api.coingecko.com/api/v3/coins/markets"
 DEXSCREENER_SEARCH = "https://api.dexscreener.com/latest/dex/search"
 DEXSCREENER_TOKEN = "https://api.dexscreener.com/latest/dex/token"
-BINANCE_KLINES = "https://api.binance.com/api/v3/klines"
-BINANCE_TICKER = "https://api.binance.com/api/v3/ticker/24hr"
+# Binance's public data mirror: api.binance.com returns HTTP 451 from US IPs
+# (incl. GitHub Actions runners), which made the weekly backtest fetch 0 candles.
+BINANCE_KLINES = "https://data-api.binance.vision/api/v3/klines"
+BINANCE_TICKER = "https://data-api.binance.vision/api/v3/ticker/24hr"
 FEAR_GREED_URL = "https://api.alternative.me/fng/"
 COINPAPRIKA_SEARCH = "https://api.coinpaprika.com/v1/search"
 COINPAPRIKA_TRENDING = "https://api.coinpaprika.com/v1/search/trending"
