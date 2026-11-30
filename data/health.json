@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-11-30T04:45:38.035245+00:00",
+ "generated_at": "2026-11-30T17:37:38.711779+00:00",
  "overall": "warn",
- "code_version": "0d3862a",
- "verdict_count": 40,
+ "code_version": "93d65dd",
+ "verdict_count": 39,
  "checks": [
   {
    "id": "bus_freshness",
    "name": "Signal freshness",
    "status": "ok",
-   "detail": "68 signals, oldest 61h",
-   "oldest_h": 61.0
+   "detail": "75 signals, oldest 65h",
+   "oldest_h": 64.8
   },
   {
    "id": "agents_active",
    "name": "Agents producing signals",
    "status": "ok",
-   "detail": "active: dd 12, derivatives 4, fundraising 1, kronos 4, macro 1, microcap 20, santiment 8",
+   "detail": "active: dd 8, derivatives 2, fundraising 2, kronos 10, macro 1, microcap 15, santiment 6",
    "counts": {
-    "microcap": 20,
-    "dd": 12,
+    "microcap": 15,
+    "dd": 8,
     "macro": 1,
-    "santiment": 8,
-    "derivatives": 4,
-    "fundraising": 1,
-    "kronos": 4
+    "santiment": 6,
+    "fundraising": 2,
+    "derivatives": 2,
+    "kronos": 10
    }
   },
   {
    "id": "verdicts",
    "name": "Verdicts produced",
    "status": "ok",
-   "detail": "40 verdicts"
+   "detail": "39 verdicts"
   },
   {
    "id": "paper_execution",
@@ -49,21 +49,17 @@
    "id": "kronos",
    "name": "Kronos forecasts",
    "status": "ok",
-   "detail": "26/30 coins forecast, 4 signals \u00b7 direction hit rate 57.7% over 546 graded"
+   "detail": "27/30 coins forecast, 10 signals \u00b7 direction hit rate 56.9% over 573 graded"
   },
   {
    "id": "drawdown",
    "name": "Paper drawdown",
    "status": "warn",
-   "detail": "equity 82.62, 17.4% below peak",
-   "drawdown_pct": 17.38
+   "detail": "equity 82.19, 17.8% below peak",
+   "drawdown_pct": 17.81
   }
  ],
  "history": [
-  {
-   "t": "2026-11-07T21:12:26.919489+00:00",
-   "overall": "ok"
-  },
   {
    "t": "2026-11-08T02:57:06.527231+00:00",
    "overall": "ok"
@@ -298,6 +294,10 @@
   },
   {
    "t": "2026-11-30T04:45:38.035245+00:00",
+   "overall": "warn"
+  },
+  {
+   "t": "2026-11-30T17:37:38.711779+00:00",
    "overall": "warn"
   }
  ]
