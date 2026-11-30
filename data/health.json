@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-11-29T23:30:14.829066+00:00",
+ "generated_at": "2026-11-30T04:45:38.035245+00:00",
  "overall": "warn",
- "code_version": "a5d4cca",
- "verdict_count": 38,
+ "code_version": "0d3862a",
+ "verdict_count": 40,
  "checks": [
   {
    "id": "bus_freshness",
    "name": "Signal freshness",
    "status": "ok",
-   "detail": "76 signals, oldest 70h",
-   "oldest_h": 70.2
+   "detail": "68 signals, oldest 61h",
+   "oldest_h": 61.0
   },
   {
    "id": "agents_active",
    "name": "Agents producing signals",
    "status": "ok",
-   "detail": "active: dd 8, derivatives 2, fundraising 1, kronos 17, macro 1, microcap 15, santiment 7",
+   "detail": "active: dd 12, derivatives 4, fundraising 1, kronos 4, macro 1, microcap 20, santiment 8",
    "counts": {
-    "microcap": 15,
+    "microcap": 20,
+    "dd": 12,
     "macro": 1,
-    "dd": 8,
-    "santiment": 7,
-    "derivatives": 2,
+    "santiment": 8,
+    "derivatives": 4,
     "fundraising": 1,
-    "kronos": 17
+    "kronos": 4
    }
   },
   {
    "id": "verdicts",
    "name": "Verdicts produced",
    "status": "ok",
-   "detail": "38 verdicts"
+   "detail": "40 verdicts"
   },
   {
    "id": "paper_execution",
@@ -49,21 +49,17 @@
    "id": "kronos",
    "name": "Kronos forecasts",
    "status": "ok",
-   "detail": "27/30 coins forecast, 17 signals \u00b7 direction hit rate 56.3% over 547 graded"
+   "detail": "26/30 coins forecast, 4 signals \u00b7 direction hit rate 57.7% over 546 graded"
   },
   {
    "id": "drawdown",
    "name": "Paper drawdown",
    "status": "warn",
-   "detail": "equity 82.15, 17.8% below peak",
-   "drawdown_pct": 17.85
+   "detail": "equity 82.62, 17.4% below peak",
+   "drawdown_pct": 17.38
   }
  ],
  "history": [
-  {
-   "t": "2026-11-07T17:26:08.833672+00:00",
-   "overall": "ok"
-  },
   {
    "t": "2026-11-07T21:12:26.919489+00:00",
    "overall": "ok"
@@ -298,6 +294,10 @@
   },
   {
    "t": "2026-11-29T23:30:14.829066+00:00",
+   "overall": "warn"
+  },
+  {
+   "t": "2026-11-30T04:45:38.035245+00:00",
    "overall": "warn"
   }
  ]
