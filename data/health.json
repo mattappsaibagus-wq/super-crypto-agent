@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-02T09:40:25.697540+00:00",
+ "generated_at": "2026-12-03T14:01:57.639331+00:00",
  "overall": "warn",
- "code_version": "b74e021",
- "verdict_count": 32,
+ "code_version": "b021950",
+ "verdict_count": 33,
  "checks": [
   {
    "id": "bus_freshness",
    "name": "Signal freshness",
    "status": "ok",
-   "detail": "55 signals, oldest 67h",
-   "oldest_h": 67.0
+   "detail": "57 signals, oldest 68h",
+   "oldest_h": 68.4
   },
   {
    "id": "agents_active",
    "name": "Agents producing signals",
    "status": "ok",
-   "detail": "active: dd 8, derivatives 5, fundraising 2, kronos 8, macro 1, microcap 15, santiment 1",
+   "detail": "active: dd 8, derivatives 10, fundraising 2, kronos 9, macro 1, microcap 15, santiment 3",
    "counts": {
     "dd": 8,
     "macro": 1,
     "microcap": 15,
-    "derivatives": 5,
+    "derivatives": 10,
     "fundraising": 2,
-    "santiment": 1,
-    "kronos": 8
+    "santiment": 3,
+    "kronos": 9
    }
   },
   {
    "id": "verdicts",
    "name": "Verdicts produced",
    "status": "ok",
-   "detail": "32 verdicts"
+   "detail": "33 verdicts"
   },
   {
    "id": "paper_execution",
@@ -49,21 +49,17 @@
    "id": "kronos",
    "name": "Kronos forecasts",
    "status": "ok",
-   "detail": "27/30 coins forecast, 8 signals \u00b7 direction hit rate 55.2% over 596 graded"
+   "detail": "22/30 coins forecast, 9 signals \u00b7 direction hit rate 56.3% over 595 graded"
   },
   {
    "id": "drawdown",
    "name": "Paper drawdown",
    "status": "warn",
-   "detail": "equity 82.57, 17.4% below peak",
-   "drawdown_pct": 17.43
+   "detail": "equity 82.14, 17.9% below peak",
+   "drawdown_pct": 17.86
   }
  ],
  "history": [
-  {
-   "t": "2026-11-08T21:29:09.093230+00:00",
-   "overall": "ok"
-  },
   {
    "t": "2026-11-09T03:17:00.161138+00:00",
    "overall": "ok"
@@ -298,6 +294,10 @@
   },
   {
    "t": "2026-12-02T09:40:25.697540+00:00",
+   "overall": "warn"
+  },
+  {
+   "t": "2026-12-03T14:01:57.639331+00:00",
    "overall": "warn"
   }
  ]
