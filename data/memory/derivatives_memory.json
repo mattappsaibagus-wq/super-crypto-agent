@@ -2648,7 +2648,7 @@
       "price": 0.005406,
       "timestamp": "2026-11-26T15:53:20.744482+00:00",
       "outcome_24h": 5.71,
-      "outcome_7d": null
+      "outcome_7d": -12.42
     },
     {
       "coin": "INIT",
@@ -2989,6 +2989,66 @@
       "timestamp": "2026-12-03T13:57:44.040546+00:00",
       "outcome_24h": null,
       "outcome_7d": null
+    },
+    {
+      "coin": "BIGTIME",
+      "signal": "funding_squeeze",
+      "confidence": 0.6,
+      "raw_confidence": 0.8,
+      "price": 0.00539,
+      "timestamp": "2026-12-04T09:20:24.841302+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
+    },
+    {
+      "coin": "BIGTIME",
+      "signal": "oi_buildup",
+      "confidence": 0.6,
+      "raw_confidence": 0.8,
+      "price": 0.00539,
+      "timestamp": "2026-12-04T09:20:24.858329+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
+    },
+    {
+      "coin": "STABLE",
+      "signal": "funding_squeeze",
+      "confidence": 0.6,
+      "raw_confidence": 0.8,
+      "price": 0.022731,
+      "timestamp": "2026-12-04T09:20:24.875600+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
+    },
+    {
+      "coin": "STABLE",
+      "signal": "oi_buildup",
+      "confidence": 0.6,
+      "raw_confidence": 0.8,
+      "price": 0.022731,
+      "timestamp": "2026-12-04T09:20:24.892898+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
+    },
+    {
+      "coin": "CASHCAT",
+      "signal": "funding_overheated",
+      "confidence": 0.537,
+      "raw_confidence": 0.716,
+      "price": 0.047916,
+      "timestamp": "2026-12-04T09:20:24.910006+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
+    },
+    {
+      "coin": "MEME",
+      "signal": "oi_flush",
+      "confidence": 0.509,
+      "raw_confidence": 0.678,
+      "price": 0.00039,
+      "timestamp": "2026-12-04T09:20:24.927104+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
     }
   ],
   "weights": {
@@ -3028,8 +3088,8 @@
     "advisor_avoid": 0.5,
     "low_liquidity_risk": 0.5,
     "active_addresses_spike": 0.5,
-    "oi_buildup": 0.2231,
-    "oi_flush": 0.2926,
+    "oi_buildup": 0.2239,
+    "oi_flush": 0.2916,
     "sustainability": 0.5,
     "strong_volume_ratio": 0.5,
     "dev_activity_up": 0.5,
@@ -3039,13 +3099,13 @@
     "holder_healthy": 0.5,
     "market_traction": 0.5,
     "advisor_buy": 0.5,
-    "funding_squeeze": 0.229,
+    "funding_squeeze": 0.2267,
     "age_signal": 0.5,
     "funding_overheated": 0.2414,
     "kronos_forecast_up": 0.5,
     "kronos_forecast_down": 0.5
   },
-  "runs": 299,
+  "runs": 305,
   "accuracy_history": [
     {
       "weights": {
@@ -14601,6 +14661,63 @@
         "kronos_forecast_down": 0.5
       },
       "sample_size": 245
+    },
+    {
+      "weights": {
+        "age_survivorship": 0.5,
+        "news_bearish": 0.5,
+        "price_move": 0.5,
+        "momentum": 0.5,
+        "advisor_watch": 0.5,
+        "pattern_bearish": 0.5,
+        "dex_listing": 0.5,
+        "microcap_opportunity": 0.5,
+        "sentiment_bear": 0.5,
+        "trending_boost": 0.5,
+        "meta_agent_deprioritized": 0.5,
+        "whale_onchain_down": 0.5,
+        "active_addresses_fade": 0.5,
+        "fresh_funding": 0.5,
+        "whale_onchain": 0.5,
+        "news_event": 0.5,
+        "regime_risk_off": 0.5,
+        "correlation_dump": 0.5,
+        "news_bullish": 0.5,
+        "holder_concentration": 0.5,
+        "dd_result": 0.5,
+        "holder_red_flag": 0.5,
+        "social_spike": 0.5,
+        "volume_spike": 0.5,
+        "sentiment_shot": 0.5,
+        "correlation_spike": 0.5,
+        "pattern_bullish": 0.5,
+        "meta_agent_trusted": 0.5,
+        "whale_up": 0.5,
+        "advisor_hold": 0.5,
+        "liquidity_depth": 0.5,
+        "regime_neutral": 0.5,
+        "liquidity_health": 0.5,
+        "advisor_avoid": 0.5,
+        "low_liquidity_risk": 0.5,
+        "active_addresses_spike": 0.5,
+        "oi_buildup": 0.2239,
+        "oi_flush": 0.2916,
+        "sustainability": 0.5,
+        "strong_volume_ratio": 0.5,
+        "dev_activity_up": 0.5,
+        "regime_risk_on": 0.5,
+        "whale_down": 0.5,
+        "volume_depth": 0.5,
+        "holder_healthy": 0.5,
+        "market_traction": 0.5,
+        "advisor_buy": 0.5,
+        "funding_squeeze": 0.2267,
+        "age_signal": 0.5,
+        "funding_overheated": 0.2414,
+        "kronos_forecast_up": 0.5,
+        "kronos_forecast_down": 0.5
+      },
+      "sample_size": 245
     }
   ],
   "calibration": {
@@ -14613,7 +14730,7 @@
       "3": {
         "n": 84,
         "mean_conf": 0.6097,
-        "mean_acc": 0.131
+        "mean_acc": 0.119
       },
       "2": {
         "n": 156,
@@ -14621,7 +14738,7 @@
         "mean_acc": 0.1474
       }
     },
-    "ece": 0.3884,
+    "ece": 0.3925,
     "n": 245
   },
   "regime_weights": {
@@ -14716,8 +14833,8 @@
       "advisor_avoid": 0.5,
       "low_liquidity_risk": 0.5,
       "active_addresses_spike": 0.5,
-      "oi_buildup": 0.2231,
-      "oi_flush": 0.2926,
+      "oi_buildup": 0.2239,
+      "oi_flush": 0.2916,
       "sustainability": 0.5,
       "strong_volume_ratio": 0.5,
       "dev_activity_up": 0.5,
@@ -14727,7 +14844,7 @@
       "holder_healthy": 0.5,
       "market_traction": 0.5,
       "advisor_buy": 0.5,
-      "funding_squeeze": 0.229,
+      "funding_squeeze": 0.2267,
       "age_signal": 0.5,
       "funding_overheated": 0.2414,
       "kronos_forecast_up": 0.5,
@@ -14790,730 +14907,730 @@
   },
   "agent_stats": {
     "unknown": {
-      "samples": 26308,
-      "wins": 4814,
-      "avg_return": -2.762,
+      "samples": 26553,
+      "wins": 4851,
+      "avg_return": -2.812,
       "win_rate": 0.183
     }
   },
   "snapshot": {
-    "t": 1796306263.7342374,
+    "t": 1796376024.823038,
     "markets": {
       "BTC": {
-        "oi_usd": 2515261940.6522346,
-        "price": 52518.0
+        "oi_usd": 2381264788.79496,
+        "price": 50898.0
       },
       "ETH": {
-        "oi_usd": 1250479571.186279,
-        "price": 1548.6
+        "oi_usd": 1175141720.816,
+        "price": 1545.2
       },
       "ATOM": {
-        "oi_usd": 3263206.812012,
-        "price": 1.0962
+        "oi_usd": 3275028.2980079995,
+        "price": 1.0994
       },
       "DYDX": {
-        "oi_usd": 1073530.2402899999,
-        "price": 0.06795
+        "oi_usd": 1028447.5183740001,
+        "price": 0.06519
       },
       "SOL": {
-        "oi_usd": 297282979.3283997,
-        "price": 65.27
+        "oi_usd": 281582834.56200004,
+        "price": 66.9
       },
       "AVAX": {
-        "oi_usd": 10777617.21399,
-        "price": 6.0565
+        "oi_usd": 10504240.519344,
+        "price": 6.0456
       },
       "BNB": {
-        "oi_usd": 18808117.31432,
-        "price": 511.67
+        "oi_usd": 22965824.40544,
+        "price": 496.16
       },
       "APE": {
-        "oi_usd": 1832136.5746159998,
-        "price": 0.05062
+        "oi_usd": 1746287.6080299998,
+        "price": 0.04529
       },
       "OP": {
-        "oi_usd": 1663388.09784,
-        "price": 0.07164
+        "oi_usd": 1596081.420832,
+        "price": 0.07199
       },
       "LTC": {
-        "oi_usd": 11271672.614400001,
-        "price": 39.426
+        "oi_usd": 10666121.067,
+        "price": 39.235
       },
       "ARB": {
-        "oi_usd": 6287691.825442001,
-        "price": 0.11339
+        "oi_usd": 6384049.850412,
+        "price": 0.11791
       },
       "DOGE": {
-        "oi_usd": 21692609.241052,
-        "price": 0.054382
+        "oi_usd": 21296674.493,
+        "price": 0.054875
       },
       "INJ": {
-        "oi_usd": 3474896.8799999994,
-        "price": 6.1195
+        "oi_usd": 3286056.9193200003,
+        "price": 6.1649
       },
       "SUI": {
-        "oi_usd": 18166716.7093,
-        "price": 0.6185
+        "oi_usd": 16557828.287193999,
+        "price": 0.63059
       },
       "PEPE": {
-        "oi_usd": 13225162.980912,
-        "price": 3.254e-06
+        "oi_usd": 12865596.332076,
+        "price": 3.2220000000000002e-06
       },
       "CRV": {
-        "oi_usd": 4515831.006422,
-        "price": 0.15647
+        "oi_usd": 4763001.444387999,
+        "price": 0.15374
       },
       "LDO": {
-        "oi_usd": 4546197.731016,
-        "price": 0.22082
+        "oi_usd": 4411984.43139,
+        "price": 0.21685
       },
       "LINK": {
-        "oi_usd": 28641069.674,
-        "price": 8.4574
+        "oi_usd": 28322791.416,
+        "price": 8.4275
       },
       "STX": {
-        "oi_usd": 997397.9540500002,
-        "price": 0.23467
+        "oi_usd": 1048367.4750000001,
+        "price": 0.23175
       },
       "CFX": {
-        "oi_usd": 1237333.08901,
-        "price": 0.031585
+        "oi_usd": 1215466.7020959998,
+        "price": 0.031006
       },
       "GMX": {
-        "oi_usd": 640235.19552,
-        "price": 8.1295
+        "oi_usd": 634616.0521499999,
+        "price": 8.2023
       },
       "SNX": {
-        "oi_usd": 426205.566176,
-        "price": 0.13382
+        "oi_usd": 398074.44904800004,
+        "price": 0.13148
       },
       "XRP": {
-        "oi_usd": 58034326.19996,
-        "price": 0.86791
+        "oi_usd": 60092618.81999999,
+        "price": 0.821
       },
       "BCH": {
-        "oi_usd": 3409129.52948,
-        "price": 199.468
+        "oi_usd": 2890276.938,
+        "price": 198.18
       },
       "APT": {
-        "oi_usd": 2283859.1222579996,
-        "price": 0.3661
+        "oi_usd": 2234095.311924,
+        "price": 0.3717
       },
       "AAVE": {
-        "oi_usd": 31164966.922460005,
-        "price": 88.669
+        "oi_usd": 30947934.41688,
+        "price": 88.483
       },
       "COMP": {
-        "oi_usd": 464018.91731999995,
-        "price": 17.619
+        "oi_usd": 459491.73480000003,
+        "price": 17.349
       },
       "WLD": {
-        "oi_usd": 17736451.5241,
-        "price": 0.22915
+        "oi_usd": 17569337.305104002,
+        "price": 0.22681
       },
       "YGG": {
-        "oi_usd": 305142.82344,
-        "price": 0.02093
+        "oi_usd": 298663.146348,
+        "price": 0.020874
       },
       "TRX": {
-        "oi_usd": 10050072.5387,
-        "price": 0.28381
+        "oi_usd": 9530002.03726,
+        "price": 0.28069
       },
       "SHIB": {
-        "oi_usd": 2224349.099826,
-        "price": 3.439e-06
+        "oi_usd": 2122206.02649,
+        "price": 3.421e-06
       },
       "UNI": {
-        "oi_usd": 18694865.221200008,
-        "price": 4.4366
+        "oi_usd": 15770331.47614,
+        "price": 4.22501
       },
       "SEI": {
-        "oi_usd": 1295311.812928,
-        "price": 0.033376
+        "oi_usd": 1275287.208626,
+        "price": 0.033431
       },
       "RUNE": {
-        "oi_usd": 2472507.5522,
-        "price": 0.5285
+        "oi_usd": 2360230.9566,
+        "price": 0.5038
       },
       "ZRO": {
-        "oi_usd": 29295979.91442401,
-        "price": 0.93916
+        "oi_usd": 26848125.698400002,
+        "price": 0.87336
       },
       "DOT": {
-        "oi_usd": 4889983.338432001,
-        "price": 0.60183
+        "oi_usd": 4719204.16968,
+        "price": 0.6006
       },
       "BANANA": {
-        "oi_usd": 118935.09629999999,
-        "price": 2.5115
+        "oi_usd": 118851.1596,
+        "price": 2.571
       },
       "TRB": {
-        "oi_usd": 331143.75872,
-        "price": 12.616
+        "oi_usd": 319183.3776,
+        "price": 12.52
       },
       "BIGTIME": {
-        "oi_usd": 341903.14998399996,
-        "price": 0.003964
+        "oi_usd": 1461773.2498599999,
+        "price": 0.00539
       },
       "KAS": {
-        "oi_usd": 1550656.38822,
-        "price": 0.02469
+        "oi_usd": 1488813.740752,
+        "price": 0.024232
       },
       "BLUR": {
-        "oi_usd": 710211.9995960001,
-        "price": 0.003811
+        "oi_usd": 649305.7297499999,
+        "price": 0.003741
       },
       "TIA": {
-        "oi_usd": 3005188.39525,
-        "price": 0.30325
+        "oi_usd": 2883929.52825,
+        "price": 0.29585
       },
       "BSV": {
-        "oi_usd": 466615.4925,
-        "price": 13.227
+        "oi_usd": 439204.095,
+        "price": 12.546
       },
       "ADA": {
-        "oi_usd": 20199400.64472,
-        "price": 0.13708
+        "oi_usd": 19412358.966500003,
+        "price": 0.13775
       },
       "MINA": {
-        "oi_usd": 861510.028148,
-        "price": 0.039446
+        "oi_usd": 849595.8064799999,
+        "price": 0.039324
       },
       "POLYX": {
-        "oi_usd": 27650.627016,
-        "price": 0.024369
+        "oi_usd": 26784.382331999997,
+        "price": 0.023794
       },
       "GAS": {
-        "oi_usd": 134485.89077,
-        "price": 0.92645
+        "oi_usd": 140638.763844,
+        "price": 0.94293
       },
       "PENDLE": {
-        "oi_usd": 4450988.714848,
-        "price": 1.131892
+        "oi_usd": 4349269.6911,
+        "price": 1.10765
       },
       "FET": {
-        "oi_usd": 2588787.9,
-        "price": 0.11835
+        "oi_usd": 2602959.26112,
+        "price": 0.11646
       },
       "NEAR": {
-        "oi_usd": 116967738.28476012,
-        "price": 3.2703
+        "oi_usd": 128519805.83016,
+        "price": 3.3186
       },
       "MEME": {
-        "oi_usd": 2017492.5511200002,
-        "price": 0.000456
+        "oi_usd": 1299530.7577199999,
+        "price": 0.00039
       },
       "ORDI": {
-        "oi_usd": 214067.1218,
-        "price": 2.5153
+        "oi_usd": 211466.21692,
+        "price": 2.4745
       },
       "NEO": {
-        "oi_usd": 308608.71128999995,
-        "price": 1.4685
+        "oi_usd": 306943.78303600004,
+        "price": 1.4446
       },
       "ZEN": {
-        "oi_usd": 219299.49718600002,
-        "price": 3.5651
+        "oi_usd": 224302.62329999998,
+        "price": 3.5925
       },
       "FIL": {
-        "oi_usd": 3547227.9920000006,
-        "price": 0.47564
+        "oi_usd": 2510769.393488,
+        "price": 0.48586
       },
       "PYTH": {
-        "oi_usd": 1649648.6953999999,
-        "price": 0.044945
+        "oi_usd": 1506559.6872720001,
+        "price": 0.044532
       },
       "SUSHI": {
-        "oi_usd": 196096.25599200002,
-        "price": 0.14742
+        "oi_usd": 193601.23005599994,
+        "price": 0.15002
       },
       "IMX": {
-        "oi_usd": 567890.773802,
-        "price": 0.08609
+        "oi_usd": 563254.663092,
+        "price": 0.08569
       },
       "BONK": {
-        "oi_usd": 2650978.39257,
-        "price": 2.043e-06
+        "oi_usd": 2373622.6212520003,
+        "price": 1.9940000000000003e-06
       },
       "GMT": {
-        "oi_usd": 142980.60066,
-        "price": 0.004835
+        "oi_usd": 173515.61795999997,
+        "price": 0.004755
       },
       "SUPER": {
-        "oi_usd": 352465.13208,
-        "price": 0.10596
+        "oi_usd": 242555.16768,
+        "price": 0.103355
       },
       "JUP": {
-        "oi_usd": 6002963.0636,
-        "price": 0.21635
+        "oi_usd": 6111760.324338,
+        "price": 0.229221
       },
       "LUNC": {
-        "oi_usd": 611267.066746,
-        "price": 4.0969e-05
+        "oi_usd": 619636.84875,
+        "price": 4.0675000000000006e-05
       },
       "RSR": {
-        "oi_usd": 187826.51919999998,
-        "price": 0.001135
+        "oi_usd": 193543.32132,
+        "price": 0.001143
       },
       "GALA": {
-        "oi_usd": 279197.73342,
-        "price": 0.001315
+        "oi_usd": 277266.10535,
+        "price": 0.001325
       },
       "JTO": {
-        "oi_usd": 1242094.531368,
-        "price": 0.213652
+        "oi_usd": 1178059.0758,
+        "price": 0.1999
       },
       "ACE": {
-        "oi_usd": 242302.708888,
-        "price": 0.0779
+        "oi_usd": 235064.765952,
+        "price": 0.0768
       },
       "WIF": {
-        "oi_usd": 1982761.2227200002,
-        "price": 0.13331
+        "oi_usd": 2185316.318,
+        "price": 0.137
       },
       "CAKE": {
-        "oi_usd": 915890.7549319998,
-        "price": 1.42327
+        "oi_usd": 932306.3657399999,
+        "price": 1.3961
       },
       "PEOPLE": {
-        "oi_usd": 125435.512404,
-        "price": 0.004677
+        "oi_usd": 113502.25334,
+        "price": 0.004627
       },
       "ENS": {
-        "oi_usd": 513983.7576,
-        "price": 3.121
+        "oi_usd": 521126.4975,
+        "price": 3.0975
       },
       "ETC": {
-        "oi_usd": 1592383.475844,
-        "price": 5.1891
+        "oi_usd": 1736041.295666,
+        "price": 5.1881
       },
       "XAI": {
-        "oi_usd": 159689.957868,
-        "price": 0.00498
+        "oi_usd": 158622.53022000002,
+        "price": 0.00495
       },
       "MANTA": {
-        "oi_usd": 176365.42497000002,
-        "price": 0.03195
+        "oi_usd": 177747.138504,
+        "price": 0.03042
       },
       "UMA": {
-        "oi_usd": 107420.193696,
-        "price": 0.21544
+        "oi_usd": 108469.555398,
+        "price": 0.21481
       },
       "ONDO": {
-        "oi_usd": 8315687.6097,
-        "price": 0.25915
+        "oi_usd": 8108636.839480001,
+        "price": 0.25661
       },
       "ALT": {
-        "oi_usd": 493356.88718400005,
-        "price": 0.004184
+        "oi_usd": 484182.429614,
+        "price": 0.004133
       },
       "ZETA": {
-        "oi_usd": 474789.5776,
-        "price": 0.02648
+        "oi_usd": 463662.597514,
+        "price": 0.02603
       },
       "DYM": {
-        "oi_usd": 167292.476208,
-        "price": 0.01018
+        "oi_usd": 168159.25923,
+        "price": 0.01005
       },
       "W": {
-        "oi_usd": 1218484.3363799998,
-        "price": 0.00865
+        "oi_usd": 1198122.161008,
+        "price": 0.00866
       },
       "STRK": {
-        "oi_usd": 16454683.276415994,
-        "price": 0.03573
+        "oi_usd": 13062543.105271999,
+        "price": 0.03202
       },
       "TAO": {
-        "oi_usd": 16000945.90368,
-        "price": 171.12
+        "oi_usd": 15201936.33435,
+        "price": 168.075
       },
       "AR": {
-        "oi_usd": 462682.58305599994,
-        "price": 2.1388
+        "oi_usd": 462101.88006,
+        "price": 2.061
       },
       "FLOKI": {
-        "oi_usd": 280967.25399600004,
-        "price": 1.5213000000000002e-05
+        "oi_usd": 277158.47847,
+        "price": 1.5044999999999999e-05
       },
       "BOME": {
-        "oi_usd": 211305.14010000002,
-        "price": 0.000505
+        "oi_usd": 194598.70907399998,
+        "price": 0.000483
       },
       "ETHFI": {
-        "oi_usd": 7517729.668902,
-        "price": 0.42937
+        "oi_usd": 7723179.758536002,
+        "price": 0.41948
       },
       "ENA": {
-        "oi_usd": 23779836.65414,
-        "price": 0.097111
+        "oi_usd": 23619777.576434,
+        "price": 0.096553
       },
       "MNT": {
-        "oi_usd": 1264777.481808,
-        "price": 0.35811
+        "oi_usd": 1535970.5809,
+        "price": 0.3545
       },
       "TNSR": {
-        "oi_usd": 36434.139,
-        "price": 0.0175
+        "oi_usd": 36752.063736000004,
+        "price": 0.01733
       },
       "SAGA": {
-        "oi_usd": 1434730.0055479999,
-        "price": 0.01327
+        "oi_usd": 1397166.6158399999,
+        "price": 0.0129
       },
       "MERL": {
-        "oi_usd": 530459.8740480001,
-        "price": 0.024032
+        "oi_usd": 582560.7210360001,
+        "price": 0.026127
       },
       "HBAR": {
-        "oi_usd": 5046708.13962,
-        "price": 0.049182
+        "oi_usd": 4743757.90125,
+        "price": 0.048525
       },
       "POPCAT": {
-        "oi_usd": 1041693.662864,
-        "price": 0.027718
+        "oi_usd": 1017803.6019700001,
+        "price": 0.027695
       },
       "EIGEN": {
-        "oi_usd": 997249.06252,
-        "price": 0.0937
+        "oi_usd": 919508.4341760001,
+        "price": 0.0856
       },
       "REZ": {
-        "oi_usd": 271776.59943,
-        "price": 0.002751
+        "oi_usd": 307701.483078,
+        "price": 0.002607
       },
       "NOT": {
-        "oi_usd": 176022.25796000002,
-        "price": 0.000268
+        "oi_usd": 169842.372848,
+        "price": 0.000257
       },
       "TURBO": {
-        "oi_usd": 126734.28995600001,
-        "price": 0.000541
+        "oi_usd": 127260.76886,
+        "price": 0.000535
       },
       "BRETT": {
-        "oi_usd": 164757.65808,
-        "price": 0.003085
+        "oi_usd": 152260.986,
+        "price": 0.003
       },
       "IO": {
-        "oi_usd": 333941.4575,
-        "price": 0.0875
+        "oi_usd": 366204.80778,
+        "price": 0.08405
       },
       "ZK": {
-        "oi_usd": 1002547.8890239999,
-        "price": 0.006416
+        "oi_usd": 564093.299504,
+        "price": 0.005572
       },
       "RENDER": {
-        "oi_usd": 1679766.0484799999,
-        "price": 1.2142
+        "oi_usd": 1694852.9871,
+        "price": 1.2009
       },
       "POL": {
-        "oi_usd": 3189235.33432,
-        "price": 0.071645
+        "oi_usd": 3101174.9903400005,
+        "price": 0.06703
       },
       "CELO": {
-        "oi_usd": 468776.41947,
-        "price": 0.054751
+        "oi_usd": 465579.83781600004,
+        "price": 0.054732
       },
       "HMSTR": {
-        "oi_usd": 1289607.0428799998,
-        "price": 0.000104
+        "oi_usd": 1268079.3922299999,
+        "price": 0.000103
       },
       "NEIRO": {
-        "oi_usd": 53810.565215999995,
-        "price": 4.738e-05
+        "oi_usd": 56867.073668,
+        "price": 4.637e-05
       },
       "GOAT": {
-        "oi_usd": 1002110.94408,
-        "price": 0.011338
+        "oi_usd": 977378.51556,
+        "price": 0.011094
       },
       "MOODENG": {
-        "oi_usd": 331231.122432,
-        "price": 0.028008
+        "oi_usd": 313240.13084,
+        "price": 0.026845
       },
       "GRASS": {
-        "oi_usd": 8938005.89604,
-        "price": 0.3286
+        "oi_usd": 8496186.06195,
+        "price": 0.30861
       },
       "PURR": {
-        "oi_usd": 7680306.652745999,
-        "price": 0.068757
+        "oi_usd": 7927116.965752,
+        "price": 0.071282
       },
       "PNUT": {
-        "oi_usd": 360648.603712,
-        "price": 0.02792
+        "oi_usd": 343895.31549999997,
+        "price": 0.0275
       },
       "XLM": {
-        "oi_usd": 4441643.979432,
-        "price": 0.114757
+        "oi_usd": 4183427.4719999996,
+        "price": 0.11256
       },
       "SAND": {
-        "oi_usd": 332844.15699,
-        "price": 0.032061
+        "oi_usd": 322301.133548,
+        "price": 0.031918
       },
       "IOTA": {
-        "oi_usd": 591391.4349,
-        "price": 0.03017
+        "oi_usd": 591073.540176,
+        "price": 0.029626
       },
       "ALGO": {
-        "oi_usd": 3928627.0848439997,
-        "price": 0.099253
+        "oi_usd": 4023284.12886,
+        "price": 0.10007
       },
       "HYPE": {
-        "oi_usd": 1148171401.465005,
-        "price": 60.5438
+        "oi_usd": 1152828985.8443396,
+        "price": 61.929
       },
       "ME": {
-        "oi_usd": 220735.91022000002,
-        "price": 0.03171
+        "oi_usd": 202093.803708,
+        "price": 0.03074
       },
       "MOVE": {
-        "oi_usd": 279262.461944,
-        "price": 0.004273
+        "oi_usd": 306035.63942400005,
+        "price": 0.004656
       },
       "VIRTUAL": {
-        "oi_usd": 1718513.079324,
-        "price": 0.33126
+        "oi_usd": 1456342.2885,
+        "price": 0.31991
       },
       "PENGU": {
-        "oi_usd": 2318278.8913439997,
-        "price": 0.004056
+        "oi_usd": 2433806.571808,
+        "price": 0.003902
       },
       "USUAL": {
-        "oi_usd": 436352.29431,
-        "price": 0.00983
+        "oi_usd": 562278.97797,
+        "price": 0.00985
       },
       "FARTCOIN": {
-        "oi_usd": 9988455.83125,
-        "price": 0.08125
+        "oi_usd": 9612836.21456,
+        "price": 0.07835
       },
       "AIXBT": {
-        "oi_usd": 123604.56604,
-        "price": 0.01201
+        "oi_usd": 124616.933672,
+        "price": 0.011956
       },
       "BIO": {
-        "oi_usd": 491717.734536,
-        "price": 0.014034
+        "oi_usd": 473311.197024,
+        "price": 0.013584
       },
       "GRIFFAIN": {
-        "oi_usd": 840191.64612,
-        "price": 0.008956
+        "oi_usd": 888225.39608,
+        "price": 0.00946
       },
       "SPX": {
-        "oi_usd": 1993421.0620799998,
-        "price": 0.2576
+        "oi_usd": 2097527.60622,
+        "price": 0.26385
       },
       "S": {
-        "oi_usd": 339385.91559600004,
-        "price": 0.026439
+        "oi_usd": 349648.14416,
+        "price": 0.026948
       },
       "MORPHO": {
-        "oi_usd": 2962274.67024,
-        "price": 1.4968
+        "oi_usd": 2995536.1562400004,
+        "price": 1.5724
       },
       "TRUMP": {
-        "oi_usd": 12584192.560799997,
-        "price": 0.7932
+        "oi_usd": 11358141.51976,
+        "price": 0.8218
       },
       "MELANIA": {
-        "oi_usd": 1031561.7556460002,
-        "price": 0.04721
+        "oi_usd": 1011950.758656,
+        "price": 0.04656
       },
       "ANIME": {
-        "oi_usd": 307936.846266,
-        "price": 0.002121
+        "oi_usd": 290207.75872000004,
+        "price": 0.002024
       },
       "VVV": {
-        "oi_usd": 48320222.493719965,
-        "price": 21.633
+        "oi_usd": 48382420.078302,
+        "price": 21.7289
       },
       "BERA": {
-        "oi_usd": 1747878.6602280003,
-        "price": 0.07347
+        "oi_usd": 1720719.4534999998,
+        "price": 0.07375
       },
       "LAYER": {
-        "oi_usd": 157875.676608,
-        "price": 0.039052
+        "oi_usd": 150367.22129800002,
+        "price": 0.037289
       },
       "KAITO": {
-        "oi_usd": 484039.76490000007,
-        "price": 0.15915
+        "oi_usd": 401122.86111999996,
+        "price": 0.14572
       },
       "NIL": {
-        "oi_usd": 674293.61664,
-        "price": 0.04032
+        "oi_usd": 644464.59332,
+        "price": 0.040202
       },
       "PAXG": {
-        "oi_usd": 20398341.204,
-        "price": 3741.0
+        "oi_usd": 18679906.329600003,
+        "price": 3617.4
       },
       "BABY": {
-        "oi_usd": 188008.68839999998,
-        "price": 0.00806
+        "oi_usd": 194414.799488,
+        "price": 0.007748
       },
       "WCT": {
-        "oi_usd": 155250.1472,
-        "price": 0.02672
+        "oi_usd": 141128.0556,
+        "price": 0.0266
       },
       "HYPER": {
-        "oi_usd": 67484.79413000001,
-        "price": 0.037115
+        "oi_usd": 66039.880218,
+        "price": 0.035997
       },
       "ZORA": {
-        "oi_usd": 340081.586884,
-        "price": 0.003991
+        "oi_usd": 323244.832752,
+        "price": 0.003798
       },
       "INIT": {
-        "oi_usd": 396627.050612,
-        "price": 0.100438
+        "oi_usd": 432908.368992,
+        "price": 0.111064
       },
       "NXPC": {
-        "oi_usd": 142955.865876,
-        "price": 0.120174
+        "oi_usd": 137301.2808,
+        "price": 0.1158
       },
       "SOPH": {
-        "oi_usd": 285017.39833600004,
-        "price": 0.000814
+        "oi_usd": 162987.67781999998,
+        "price": 0.000765
       },
       "RESOLV": {
-        "oi_usd": 1431186.083498,
-        "price": 0.012409
+        "oi_usd": 1376839.652916,
+        "price": 0.011954
       },
       "SYRUP": {
-        "oi_usd": 2406459.438372,
-        "price": 0.070757
+        "oi_usd": 2379233.73027,
+        "price": 0.070215
       },
       "PUMP": {
-        "oi_usd": 41736497.675203994,
-        "price": 0.002642
+        "oi_usd": 39559212.704399996,
+        "price": 0.00258
       },
       "PROVE": {
-        "oi_usd": 155308.426,
-        "price": 0.11885
+        "oi_usd": 150890.484,
+        "price": 0.1164
       },
       "XPL": {
-        "oi_usd": 21588659.530526,
-        "price": 0.046063
+        "oi_usd": 23762571.87402,
+        "price": 0.045945
       },
       "WLFI": {
-        "oi_usd": 6127080.7518299995,
-        "price": 0.011805
+        "oi_usd": 5455219.301952,
+        "price": 0.010416
       },
       "LINEA": {
-        "oi_usd": 668592.3804799999,
-        "price": 0.001648
+        "oi_usd": 666771.7098140001,
+        "price": 0.001631
       },
       "SKY": {
-        "oi_usd": 3888093.3456960004,
-        "price": 0.046809
+        "oi_usd": 3712771.2184639997,
+        "price": 0.046712
       },
       "ASTER": {
-        "oi_usd": 9126778.3602,
-        "price": 0.4007
+        "oi_usd": 10024128.199426,
+        "price": 0.397673
       },
       "AVNT": {
-        "oi_usd": 522922.93365200004,
-        "price": 0.056833
+        "oi_usd": 530632.608452,
+        "price": 0.055381
       },
       "STBL": {
-        "oi_usd": 1357936.868548,
-        "price": 0.018554
+        "oi_usd": 1314530.16125,
+        "price": 0.018125
       },
       "0G": {
-        "oi_usd": 529908.284,
-        "price": 0.097
+        "oi_usd": 486159.82603999996,
+        "price": 0.09226
       },
       "HEMI": {
-        "oi_usd": 437335.75377,
-        "price": 0.003015
+        "oi_usd": 413530.6735,
+        "price": 0.002875
       },
       "APEX": {
-        "oi_usd": 299681.72792000003,
-        "price": 0.12598
+        "oi_usd": 307179.69368,
+        "price": 0.12917
       },
       "2Z": {
-        "oi_usd": 442294.99176199996,
-        "price": 0.015151
+        "oi_usd": 434433.55410199997,
+        "price": 0.014669
       },
       "ZEC": {
-        "oi_usd": 294569612.04480004,
-        "price": 759.68
+        "oi_usd": 295748381.8350001,
+        "price": 899.55
       },
       "MON": {
-        "oi_usd": 20819989.4574,
-        "price": 0.008358
+        "oi_usd": 20393929.014718,
+        "price": 0.008323
       },
       "MET": {
-        "oi_usd": 1555676.87,
-        "price": 0.1595
+        "oi_usd": 1549726.85088,
+        "price": 0.15348
       },
       "MEGA": {
-        "oi_usd": 5430944.37114,
-        "price": 0.037003
+        "oi_usd": 5242021.0175,
+        "price": 0.035617
       },
       "CC": {
-        "oi_usd": 4072853.092146,
-        "price": 0.070113
+        "oi_usd": 4109930.668872,
+        "price": 0.069386
       },
       "ICP": {
-        "oi_usd": 2054612.7705599999,
-        "price": 1.8648
+        "oi_usd": 1892427.2059,
+        "price": 1.8235
       },
       "AERO": {
-        "oi_usd": 6371626.48008,
-        "price": 0.36262
+        "oi_usd": 6136968.3749,
+        "price": 0.35365
       },
       "STABLE": {
-        "oi_usd": 548970.432372,
-        "price": 0.021654
+        "oi_usd": 1354567.658124,
+        "price": 0.022731
       },
       "FOGO": {
-        "oi_usd": 104296.056564,
-        "price": 0.001487
+        "oi_usd": 93246.058164,
+        "price": 0.001537
       },
       "LIT": {
-        "oi_usd": 68405996.04800001,
-        "price": 2.4272
+        "oi_usd": 68724359.5416,
+        "price": 2.4582
       },
       "XMR": {
-        "oi_usd": 38303118.69216,
-        "price": 336.63
+        "oi_usd": 39629830.70592,
+        "price": 342.16
       },
       "AXS": {
-        "oi_usd": 215411.87116800004,
-        "price": 0.58552
+        "oi_usd": 212448.37269599998,
+        "price": 0.57751
       },
       "DASH": {
-        "oi_usd": 1515030.4494,
-        "price": 31.606
+        "oi_usd": 1535514.47392,
+        "price": 31.472
       },
       "SKR": {
-        "oi_usd": 120385.63845,
-        "price": 0.008505
+        "oi_usd": 121422.47011200001,
+        "price": 0.008604
       },
       "AZTEC": {
-        "oi_usd": 645187.47754,
-        "price": 0.00779
+        "oi_usd": 641455.575358,
+        "price": 0.007709
       },
       "CHIP": {
-        "oi_usd": 3063438.871386,
-        "price": 0.026833
+        "oi_usd": 2663259.2495999997,
+        "price": 0.02448
       },
       "GRAM": {
-        "oi_usd": 8102500.7052,
-        "price": 0.87274
+        "oi_usd": 7649449.2459,
+        "price": 0.82467
       },
       "CASHCAT": {
-        "oi_usd": 8783622.419682,
-        "price": 0.049929
+        "oi_usd": 7830101.237112,
+        "price": 0.047916
       },
       "PONS": {
-        "oi_usd": 5045058.9222,
-        "price": 0.1023
+        "oi_usd": 5582677.2906,
+        "price": 0.1039
       },
       "USELESS": {
-        "oi_usd": 3693646.8906400003,
-        "price": 0.087928
+        "oi_usd": 3238919.5543339998,
+        "price": 0.079967
       },
       "XTEN": {
-        "oi_usd": 5651752.0976,
-        "price": 0.13006
+        "oi_usd": 6200397.95914,
+        "price": 0.12691
       }
     }
   }
