@@ -1,69 +1,65 @@
 {
- "generated_at": "2026-12-04T20:02:14.364431+00:00",
+ "generated_at": "2026-12-05T04:54:45.347981+00:00",
  "overall": "warn",
- "code_version": "49f4706",
- "verdict_count": 36,
+ "code_version": "e649d93",
+ "verdict_count": 47,
  "checks": [
   {
    "id": "bus_freshness",
    "name": "Signal freshness",
    "status": "ok",
-   "detail": "67 signals, oldest 58h",
-   "oldest_h": 58.4
+   "detail": "84 signals, oldest 67h",
+   "oldest_h": 67.2
   },
   {
    "id": "agents_active",
    "name": "Agents producing signals",
    "status": "ok",
-   "detail": "active: dd 8, derivatives 5, fundraising 2, kronos 12, macro 1, microcap 15, santiment 4",
+   "detail": "active: dd 8, derivatives 15, fundraising 2, kronos 7, macro 1, microcap 15, santiment 6",
    "counts": {
     "dd": 8,
     "macro": 1,
     "microcap": 15,
-    "santiment": 4,
-    "derivatives": 5,
+    "santiment": 6,
     "fundraising": 2,
-    "kronos": 12
+    "derivatives": 15,
+    "kronos": 7
    }
   },
   {
    "id": "verdicts",
    "name": "Verdicts produced",
    "status": "ok",
-   "detail": "36 verdicts"
+   "detail": "47 verdicts"
   },
   {
    "id": "paper_execution",
    "name": "BUY verdicts executed",
    "status": "ok",
-   "detail": "0 BUY executed, 3 positions open"
+   "detail": "2 BUY executed, 5 positions open"
   },
   {
    "id": "price_coverage",
    "name": "Prices found",
    "status": "ok",
-   "detail": "5/5 priced",
+   "detail": "5/5 priced \u00b7 same-ticker different token rejected: XMR",
    "coverage": 1.0
   },
   {
    "id": "kronos",
    "name": "Kronos forecasts",
    "status": "ok",
-   "detail": "23/30 coins forecast, 12 signals \u00b7 direction hit rate 54.5% over 572 graded"
+   "detail": "21/30 coins forecast, 7 signals \u00b7 direction hit rate 54.2% over 572 graded"
   },
   {
    "id": "drawdown",
    "name": "Paper drawdown",
    "status": "warn",
-   "detail": "equity 81.57, 18.4% below peak",
-   "drawdown_pct": 18.43
+   "detail": "equity 80.60, 19.4% below peak",
+   "drawdown_pct": 19.4
   }
  ],
  "history": [
-  {
-   "t": "2026-11-10T00:57:58.784478+00:00",
-   "overall": "ok"
-  },
   {
    "t": "2026-11-10T13:54:38.290145+00:00",
    "overall": "ok"
@@ -298,6 +294,10 @@
   },
   {
    "t": "2026-12-04T20:02:14.364431+00:00",
+   "overall": "warn"
+  },
+  {
+   "t": "2026-12-05T04:54:45.347981+00:00",
    "overall": "warn"
   }
  ]
