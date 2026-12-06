@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-05T23:36:00.364517+00:00",
+ "generated_at": "2026-12-06T04:32:40.925336+00:00",
  "overall": "warn",
- "code_version": "36dcfba",
- "verdict_count": 54,
+ "code_version": "643c314",
+ "verdict_count": 57,
  "checks": [
   {
    "id": "bus_freshness",
    "name": "Signal freshness",
    "status": "ok",
-   "detail": "97 signals, oldest 58h",
-   "oldest_h": 57.6
+   "detail": "101 signals, oldest 63h",
+   "oldest_h": 62.5
   },
   {
    "id": "agents_active",
    "name": "Agents producing signals",
    "status": "ok",
-   "detail": "active: dd 8, derivatives 15, fundraising 2, kronos 9, macro 1, microcap 15, santiment 8",
+   "detail": "active: dd 10, derivatives 18, fundraising 2, kronos 8, macro 1, microcap 20, santiment 8",
    "counts": {
-    "dd": 8,
+    "dd": 10,
     "macro": 1,
-    "microcap": 15,
+    "microcap": 20,
     "santiment": 8,
     "fundraising": 2,
-    "derivatives": 15,
-    "kronos": 9
+    "derivatives": 18,
+    "kronos": 8
    }
   },
   {
    "id": "verdicts",
    "name": "Verdicts produced",
    "status": "ok",
-   "detail": "54 verdicts"
+   "detail": "57 verdicts"
   },
   {
    "id": "paper_execution",
    "name": "BUY verdicts executed",
    "status": "ok",
-   "detail": "2 BUY executed, 5 positions open"
+   "detail": "0 BUY executed, 5 positions open"
   },
   {
    "id": "price_coverage",
@@ -49,21 +49,17 @@
    "id": "kronos",
    "name": "Kronos forecasts",
    "status": "ok",
-   "detail": "24/30 coins forecast, 9 signals \u00b7 direction hit rate 52.5% over 558 graded"
+   "detail": "24/30 coins forecast, 8 signals \u00b7 direction hit rate 52.3% over 554 graded"
   },
   {
    "id": "drawdown",
    "name": "Paper drawdown",
    "status": "warn",
-   "detail": "equity 79.81, 20.2% below peak",
-   "drawdown_pct": 20.19
+   "detail": "equity 80.44, 19.6% below peak",
+   "drawdown_pct": 19.56
   }
  ],
  "history": [
-  {
-   "t": "2026-11-11T03:24:27.561160+00:00",
-   "overall": "ok"
-  },
   {
    "t": "2026-11-11T13:07:37.506686+00:00",
    "overall": "ok"
@@ -298,6 +294,10 @@
   },
   {
    "t": "2026-12-05T23:36:00.364517+00:00",
+   "overall": "warn"
+  },
+  {
+   "t": "2026-12-06T04:32:40.925336+00:00",
    "overall": "warn"
   }
  ]
