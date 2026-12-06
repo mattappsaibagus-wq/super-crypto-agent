@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-06T14:51:15.898366+00:00",
+ "generated_at": "2026-12-06T23:46:07.255681+00:00",
  "overall": "warn",
- "code_version": "eb307ed",
- "verdict_count": 57,
+ "code_version": "fca4e34",
+ "verdict_count": 45,
  "checks": [
   {
    "id": "bus_freshness",
    "name": "Signal freshness",
    "status": "ok",
-   "detail": "100 signals, oldest 53h",
-   "oldest_h": 53.4
+   "detail": "75 signals, oldest 62h",
+   "oldest_h": 62.4
   },
   {
    "id": "agents_active",
    "name": "Agents producing signals",
    "status": "ok",
-   "detail": "active: dd 8, derivatives 9, fundraising 2, kronos 14, macro 1, microcap 15, santiment 7",
+   "detail": "active: dd 8, derivatives 2, fundraising 2, kronos 6, macro 1, microcap 15, santiment 6",
    "counts": {
     "dd": 8,
     "macro": 1,
     "microcap": 15,
-    "santiment": 7,
+    "santiment": 6,
     "fundraising": 2,
-    "derivatives": 9,
-    "kronos": 14
+    "derivatives": 2,
+    "kronos": 6
    }
   },
   {
    "id": "verdicts",
    "name": "Verdicts produced",
    "status": "ok",
-   "detail": "57 verdicts"
+   "detail": "45 verdicts"
   },
   {
    "id": "paper_execution",
@@ -49,21 +49,17 @@
    "id": "kronos",
    "name": "Kronos forecasts",
    "status": "ok",
-   "detail": "24/30 coins forecast, 14 signals \u00b7 direction hit rate 52.5% over 552 graded"
+   "detail": "22/30 coins forecast, 6 signals \u00b7 direction hit rate 53.8% over 552 graded"
   },
   {
    "id": "drawdown",
    "name": "Paper drawdown",
    "status": "warn",
-   "detail": "equity 80.67, 19.3% below peak",
-   "drawdown_pct": 19.33
+   "detail": "equity 80.65, 19.3% below peak",
+   "drawdown_pct": 19.35
   }
  ],
  "history": [
-  {
-   "t": "2026-11-11T23:51:25.292083+00:00",
-   "overall": "ok"
-  },
   {
    "t": "2026-11-12T04:34:41.632722+00:00",
    "overall": "ok"
@@ -298,6 +294,10 @@
   },
   {
    "t": "2026-12-06T14:51:15.898366+00:00",
+   "overall": "warn"
+  },
+  {
+   "t": "2026-12-06T23:46:07.255681+00:00",
    "overall": "warn"
   }
  ]
