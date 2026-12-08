@@ -1,36 +1,36 @@
 {
- "generated_at": "2026-12-08T05:55:31.072257+00:00",
+ "generated_at": "2026-12-08T17:22:23.936086+00:00",
  "overall": "warn",
- "code_version": "cfabf59",
- "verdict_count": 34,
+ "code_version": "e41188a",
+ "verdict_count": 37,
  "checks": [
   {
    "id": "bus_freshness",
    "name": "Signal freshness",
    "status": "ok",
-   "detail": "74 signals, oldest 63h",
-   "oldest_h": 63.1
+   "detail": "74 signals, oldest 42h",
+   "oldest_h": 41.6
   },
   {
    "id": "agents_active",
    "name": "Agents producing signals",
    "status": "ok",
-   "detail": "active: dd 8, derivatives 8, fundraising 1, kronos 11, macro 1, microcap 15, santiment 12",
+   "detail": "active: dd 8, derivatives 2, fundraising 2, kronos 7, macro 1, microcap 15, santiment 11",
    "counts": {
     "dd": 8,
     "macro": 1,
     "microcap": 15,
-    "santiment": 12,
-    "fundraising": 1,
-    "derivatives": 8,
-    "kronos": 11
+    "santiment": 11,
+    "fundraising": 2,
+    "derivatives": 2,
+    "kronos": 7
    }
   },
   {
    "id": "verdicts",
    "name": "Verdicts produced",
    "status": "ok",
-   "detail": "34 verdicts"
+   "detail": "37 verdicts"
   },
   {
    "id": "paper_execution",
@@ -49,21 +49,17 @@
    "id": "kronos",
    "name": "Kronos forecasts",
    "status": "ok",
-   "detail": "27/30 coins forecast, 11 signals \u00b7 direction hit rate 51.7% over 575 graded"
+   "detail": "27/30 coins forecast, 7 signals \u00b7 direction hit rate 51.3% over 573 graded"
   },
   {
    "id": "drawdown",
    "name": "Paper drawdown",
    "status": "warn",
-   "detail": "equity 80.70, 19.3% below peak",
-   "drawdown_pct": 19.3
+   "detail": "equity 80.45, 19.6% below peak",
+   "drawdown_pct": 19.55
   }
  ],
  "history": [
-  {
-   "t": "2026-11-13T03:50:45.585957+00:00",
-   "overall": "warn"
-  },
   {
    "t": "2026-11-13T13:34:52.985564+00:00",
    "overall": "ok"
@@ -298,6 +294,10 @@
   },
   {
    "t": "2026-12-08T05:55:31.072257+00:00",
+   "overall": "warn"
+  },
+  {
+   "t": "2026-12-08T17:22:23.936086+00:00",
    "overall": "warn"
   }
  ]
