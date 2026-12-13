@@ -4119,6 +4119,46 @@
       "timestamp": "2026-12-12T12:37:19.453171+00:00",
       "outcome_24h": null,
       "outcome_7d": null
+    },
+    {
+      "coin": "SUI",
+      "signal": "dev_activity_up",
+      "confidence": 0.511,
+      "raw_confidence": 0.681,
+      "price": 0.589174,
+      "timestamp": "2026-12-13T07:07:27.724470+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
+    },
+    {
+      "coin": "XRP",
+      "signal": "dev_activity_up",
+      "confidence": 0.531,
+      "raw_confidence": 0.708,
+      "price": 0.790234,
+      "timestamp": "2026-12-13T07:07:27.743466+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
+    },
+    {
+      "coin": "ETH",
+      "signal": "dev_activity_up",
+      "confidence": 0.519,
+      "raw_confidence": 0.692,
+      "price": 1486.37,
+      "timestamp": "2026-12-13T07:07:27.762951+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
+    },
+    {
+      "coin": "ZEC",
+      "signal": "dev_activity_up",
+      "confidence": 0.6,
+      "raw_confidence": 0.8,
+      "price": 730.03,
+      "timestamp": "2026-12-13T07:07:27.782260+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
     }
   ],
   "weights": {
@@ -4175,7 +4215,7 @@
     "kronos_forecast_up": 0.5,
     "kronos_forecast_down": 0.5
   },
-  "runs": 412,
+  "runs": 416,
   "accuracy_history": [
     {
       "weights": {
@@ -16757,6 +16797,63 @@
         "kronos_forecast_down": 0.5
       },
       "sample_size": 363
+    },
+    {
+      "weights": {
+        "age_survivorship": 0.5,
+        "news_bearish": 0.5,
+        "price_move": 0.5,
+        "momentum": 0.5,
+        "advisor_watch": 0.5,
+        "pattern_bearish": 0.5,
+        "dex_listing": 0.5,
+        "microcap_opportunity": 0.5,
+        "sentiment_bear": 0.5,
+        "trending_boost": 0.5,
+        "meta_agent_deprioritized": 0.5,
+        "whale_onchain_down": 0.5,
+        "active_addresses_fade": 0.3,
+        "fresh_funding": 0.5,
+        "whale_onchain": 0.5,
+        "news_event": 0.5,
+        "regime_risk_off": 0.5,
+        "correlation_dump": 0.5,
+        "news_bullish": 0.5,
+        "holder_concentration": 0.5,
+        "dd_result": 0.5,
+        "holder_red_flag": 0.5,
+        "social_spike": 0.4,
+        "volume_spike": 0.5,
+        "sentiment_shot": 0.5,
+        "correlation_spike": 0.5,
+        "pattern_bullish": 0.5,
+        "meta_agent_trusted": 0.5,
+        "whale_up": 0.5,
+        "advisor_hold": 0.5,
+        "liquidity_depth": 0.5,
+        "regime_neutral": 0.5,
+        "liquidity_health": 0.5,
+        "advisor_avoid": 0.5,
+        "low_liquidity_risk": 0.5,
+        "active_addresses_spike": 0.184,
+        "oi_buildup": 0.5,
+        "oi_flush": 0.5,
+        "sustainability": 0.5,
+        "strong_volume_ratio": 0.5,
+        "dev_activity_up": 0.3046,
+        "regime_risk_on": 0.5,
+        "whale_down": 0.5,
+        "volume_depth": 0.5,
+        "holder_healthy": 0.5,
+        "market_traction": 0.5,
+        "advisor_buy": 0.5,
+        "funding_squeeze": 0.5,
+        "age_signal": 0.5,
+        "funding_overheated": 0.5,
+        "kronos_forecast_up": 0.5,
+        "kronos_forecast_down": 0.5
+      },
+      "sample_size": 363
     }
   ],
   "calibration": {
@@ -16946,18 +17043,18 @@
   },
   "agent_stats": {
     "unknown": {
-      "samples": 31291,
-      "wins": 6975,
-      "avg_return": -4.248,
-      "win_rate": 0.223
+      "samples": 31654,
+      "wins": 7036,
+      "avg_return": -4.261,
+      "win_rate": 0.222
     }
   },
   "api_usage": {
     "month": "2026-12",
-    "calls": 43
+    "calls": 46
   },
   "slug_cache": {
-    "t": 1796482025.1528673,
+    "t": 1797145647.2067783,
     "map": {
       "GIGGLE": "bnb-giggle-fund",
       "LITKEY": "lit-protocol",
@@ -17598,8 +17695,8 @@
       "UTK": "utrust",
       "TEN": "tokenomy",
       "BBS": "bbs-network",
-      "TRVL": "trvl",
       "EGG": "bnb-goose-finance",
+      "TRVL": "trvl",
       "WIFI": "p-wifi-map",
       "NFP": "bnb-nfprompt",
       "KYVE": "kyve-network",
@@ -18044,9 +18141,9 @@
       "SD": "stader",
       "TIFI": "tifi-token",
       "SCCP": "sc-corinthians-fan-token",
-      "LMR": "lumerin",
       "WELL": "moonwell-artemis",
       "CRV": "curve",
+      "LMR": "lumerin",
       "PAI": "parallelai",
       "STTON": "bemo-staked-ton",
       "HAT": "top-hat",
@@ -18194,8 +18291,8 @@
       "CWEB": "coinweb",
       "GMT": "bnb-green-metaverse-token",
       "PENGU": "pudgy-penguins",
-      "WOO": "wootrade",
       "QUBIC": "qubic",
+      "WOO": "wootrade",
       "ATH": "aethir",
       "ESP": "espresso",
       "FINA": "defina-finance",
