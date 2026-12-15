@@ -1,69 +1,65 @@
 {
- "generated_at": "2026-12-14T23:45:17.126412+00:00",
+ "generated_at": "2026-12-15T17:17:05.374605+00:00",
  "overall": "warn",
- "code_version": "d2d4de1",
- "verdict_count": 40,
+ "code_version": "20fef5a",
+ "verdict_count": 34,
  "checks": [
   {
    "id": "bus_freshness",
    "name": "Signal freshness",
    "status": "ok",
-   "detail": "82 signals, oldest 59h",
-   "oldest_h": 59.1
+   "detail": "72 signals, oldest 38h",
+   "oldest_h": 38.5
   },
   {
    "id": "agents_active",
    "name": "Agents producing signals",
    "status": "ok",
-   "detail": "active: dd 8, derivatives 2, fundraising 2, kronos 23, macro 1, microcap 15, santiment 10",
+   "detail": "active: dd 8, derivatives 7, fundraising 1, kronos 15, macro 1, microcap 15, santiment 9",
    "counts": {
     "dd": 8,
     "macro": 1,
     "microcap": 15,
-    "santiment": 10,
-    "fundraising": 2,
-    "derivatives": 2,
-    "kronos": 23
+    "santiment": 9,
+    "fundraising": 1,
+    "derivatives": 7,
+    "kronos": 15
    }
   },
   {
    "id": "verdicts",
    "name": "Verdicts produced",
    "status": "ok",
-   "detail": "40 verdicts"
+   "detail": "34 verdicts"
   },
   {
    "id": "paper_execution",
    "name": "BUY verdicts executed",
    "status": "ok",
-   "detail": "0 BUY executed, 4 positions open"
+   "detail": "1 BUY executed, 4 positions open"
   },
   {
    "id": "price_coverage",
    "name": "Prices found",
    "status": "ok",
-   "detail": "5/5 priced",
+   "detail": "5/5 priced \u00b7 same-ticker different token rejected: XMR",
    "coverage": 1.0
   },
   {
    "id": "kronos",
    "name": "Kronos forecasts",
    "status": "ok",
-   "detail": "25/30 coins forecast, 23 signals \u00b7 direction hit rate 52.5% over 600 graded"
+   "detail": "29/30 coins forecast, 15 signals \u00b7 direction hit rate 52.5% over 600 graded"
   },
   {
    "id": "drawdown",
    "name": "Paper drawdown",
    "status": "warn",
-   "detail": "equity 78.75, 21.2% below peak",
-   "drawdown_pct": 21.25
+   "detail": "equity 78.66, 21.3% below peak",
+   "drawdown_pct": 21.34
   }
  ],
  "history": [
-  {
-   "t": "2026-11-16T14:09:09.093315+00:00",
-   "overall": "warn"
-  },
   {
    "t": "2026-11-17T01:14:15.961075+00:00",
    "overall": "warn"
@@ -298,6 +294,10 @@
   },
   {
    "t": "2026-12-14T23:45:17.126412+00:00",
+   "overall": "warn"
+  },
+  {
+   "t": "2026-12-15T17:17:05.374605+00:00",
    "overall": "warn"
   }
  ]
