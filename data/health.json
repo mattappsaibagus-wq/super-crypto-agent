@@ -1,69 +1,64 @@
 {
- "generated_at": "2026-12-15T17:17:05.374605+00:00",
+ "generated_at": "2026-12-16T08:16:30.827212+00:00",
  "overall": "warn",
- "code_version": "20fef5a",
- "verdict_count": 34,
+ "code_version": "5183be6",
+ "verdict_count": 38,
  "checks": [
   {
    "id": "bus_freshness",
    "name": "Signal freshness",
    "status": "ok",
-   "detail": "72 signals, oldest 38h",
-   "oldest_h": 38.5
+   "detail": "73 signals, oldest 53h",
+   "oldest_h": 53.5
   },
   {
    "id": "agents_active",
    "name": "Agents producing signals",
-   "status": "ok",
-   "detail": "active: dd 8, derivatives 7, fundraising 1, kronos 15, macro 1, microcap 15, santiment 9",
+   "status": "warn",
+   "detail": "silent this scan: dd",
    "counts": {
-    "dd": 8,
     "macro": 1,
     "microcap": 15,
-    "santiment": 9,
+    "santiment": 11,
     "fundraising": 1,
-    "derivatives": 7,
-    "kronos": 15
+    "derivatives": 8,
+    "kronos": 12
    }
   },
   {
    "id": "verdicts",
    "name": "Verdicts produced",
    "status": "ok",
-   "detail": "34 verdicts"
+   "detail": "38 verdicts"
   },
   {
    "id": "paper_execution",
    "name": "BUY verdicts executed",
    "status": "ok",
-   "detail": "1 BUY executed, 4 positions open"
+   "detail": "2 BUY executed, 5 positions open"
   },
   {
    "id": "price_coverage",
    "name": "Prices found",
    "status": "ok",
-   "detail": "5/5 priced \u00b7 same-ticker different token rejected: XMR",
+   "detail": "5/5 priced \u00b7 voided: XMR",
    "coverage": 1.0
   },
   {
    "id": "kronos",
    "name": "Kronos forecasts",
    "status": "ok",
-   "detail": "29/30 coins forecast, 15 signals \u00b7 direction hit rate 52.5% over 600 graded"
+   "detail": "28/30 coins forecast, 12 signals \u00b7 direction hit rate 52.3% over 572 graded"
   },
   {
    "id": "drawdown",
    "name": "Paper drawdown",
    "status": "warn",
-   "detail": "equity 78.66, 21.3% below peak",
-   "drawdown_pct": 21.34
+   "detail": "equity 78.79, 21.2% below peak",
+   "drawdown_pct": 21.21
   }
  ],
  "history": [
-  {
-   "t": "2026-11-17T01:14:15.961075+00:00",
-   "overall": "warn"
-  },
   {
    "t": "2026-11-17T15:02:45.634296+00:00",
    "overall": "warn"
@@ -298,6 +293,10 @@
   },
   {
    "t": "2026-12-15T17:17:05.374605+00:00",
+   "overall": "warn"
+  },
+  {
+   "t": "2026-12-16T08:16:30.827212+00:00",
    "overall": "warn"
   }
  ]
