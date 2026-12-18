@@ -1,36 +1,35 @@
 {
- "generated_at": "2026-12-18T02:57:19.518121+00:00",
+ "generated_at": "2026-12-18T11:46:23.764179+00:00",
  "overall": "warn",
- "code_version": "88778f0",
- "verdict_count": 51,
+ "code_version": "ed2b164",
+ "verdict_count": 49,
  "checks": [
   {
    "id": "bus_freshness",
    "name": "Signal freshness",
    "status": "ok",
-   "detail": "101 signals, oldest 58h",
-   "oldest_h": 57.7
+   "detail": "94 signals, oldest 66h",
+   "oldest_h": 66.5
   },
   {
    "id": "agents_active",
    "name": "Agents producing signals",
-   "status": "ok",
-   "detail": "active: dd 11, derivatives 5, fundraising 1, kronos 18, macro 1, microcap 23, santiment 10",
+   "status": "warn",
+   "detail": "silent this scan: dd",
    "counts": {
-    "dd": 11,
     "macro": 1,
-    "microcap": 23,
-    "santiment": 10,
+    "microcap": 15,
+    "santiment": 8,
     "fundraising": 1,
-    "derivatives": 5,
-    "kronos": 18
+    "derivatives": 3,
+    "kronos": 14
    }
   },
   {
    "id": "verdicts",
    "name": "Verdicts produced",
    "status": "ok",
-   "detail": "51 verdicts"
+   "detail": "49 verdicts"
   },
   {
    "id": "paper_execution",
@@ -49,21 +48,17 @@
    "id": "kronos",
    "name": "Kronos forecasts",
    "status": "ok",
-   "detail": "28/30 coins forecast, 18 signals \u00b7 direction hit rate 52.9% over 518 graded"
+   "detail": "27/30 coins forecast, 14 signals \u00b7 direction hit rate 53.9% over 519 graded"
   },
   {
    "id": "drawdown",
    "name": "Paper drawdown",
    "status": "warn",
-   "detail": "equity 78.78, 21.2% below peak",
-   "drawdown_pct": 21.22
+   "detail": "equity 78.93, 21.1% below peak",
+   "drawdown_pct": 21.07
   }
  ],
  "history": [
-  {
-   "t": "2026-11-20T00:00:53.774405+00:00",
-   "overall": "warn"
-  },
   {
    "t": "2026-11-20T05:00:09.594527+00:00",
    "overall": "warn"
@@ -298,6 +293,10 @@
   },
   {
    "t": "2026-12-18T02:57:19.518121+00:00",
+   "overall": "warn"
+  },
+  {
+   "t": "2026-12-18T11:46:23.764179+00:00",
    "overall": "warn"
   }
  ]
