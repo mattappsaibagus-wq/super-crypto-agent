@@ -1,36 +1,35 @@
 {
- "generated_at": "2026-12-24T03:53:24.387447+00:00",
+ "generated_at": "2026-12-24T12:58:02.382307+00:00",
  "overall": "warn",
- "code_version": "06f94f9",
- "verdict_count": 46,
+ "code_version": "4fc2101",
+ "verdict_count": 43,
  "checks": [
   {
    "id": "bus_freshness",
    "name": "Signal freshness",
    "status": "ok",
-   "detail": "73 signals, oldest 62h",
-   "oldest_h": 62.1
+   "detail": "73 signals, oldest 71h",
+   "oldest_h": 71.2
   },
   {
    "id": "agents_active",
    "name": "Agents producing signals",
-   "status": "ok",
-   "detail": "active: dd 8, derivatives 5, fundraising 2, kronos 7, macro 1, microcap 22, santiment 7",
+   "status": "warn",
+   "detail": "silent this scan: dd",
    "counts": {
-    "dd": 8,
     "macro": 1,
-    "microcap": 22,
-    "santiment": 7,
-    "fundraising": 2,
-    "derivatives": 5,
-    "kronos": 7
+    "microcap": 15,
+    "santiment": 5,
+    "fundraising": 3,
+    "derivatives": 1,
+    "kronos": 10
    }
   },
   {
    "id": "verdicts",
    "name": "Verdicts produced",
    "status": "ok",
-   "detail": "46 verdicts"
+   "detail": "43 verdicts"
   },
   {
    "id": "paper_execution",
@@ -49,21 +48,17 @@
    "id": "kronos",
    "name": "Kronos forecasts",
    "status": "ok",
-   "detail": "26/30 coins forecast, 7 signals \u00b7 direction hit rate 54.3% over 551 graded"
+   "detail": "25/30 coins forecast, 10 signals \u00b7 direction hit rate 53.1% over 550 graded"
   },
   {
    "id": "drawdown",
    "name": "Paper drawdown",
    "status": "warn",
-   "detail": "equity 79.53, 20.5% below peak",
-   "drawdown_pct": 20.47
+   "detail": "equity 79.89, 20.1% below peak",
+   "drawdown_pct": 20.11
   }
  ],
  "history": [
-  {
-   "t": "2026-11-28T14:42:58.151033+00:00",
-   "overall": "warn"
-  },
   {
    "t": "2026-11-28T23:05:45.256807+00:00",
    "overall": "warn"
@@ -298,6 +293,10 @@
   },
   {
    "t": "2026-12-24T03:53:24.387447+00:00",
+   "overall": "warn"
+  },
+  {
+   "t": "2026-12-24T12:58:02.382307+00:00",
    "overall": "warn"
   }
  ]
