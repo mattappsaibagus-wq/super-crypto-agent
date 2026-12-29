@@ -25289,6 +25289,46 @@
       "timestamp": "2026-12-29T14:09:00.394595+00:00",
       "outcome_24h": null,
       "outcome_7d": null
+    },
+    {
+      "coin": "BANANA",
+      "signal": "kronos_forecast_down",
+      "confidence": 0.637,
+      "raw_confidence": 0.85,
+      "price": 3.486,
+      "timestamp": "2026-12-29T22:57:43.753042+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
+    },
+    {
+      "coin": "MOVE",
+      "signal": "kronos_forecast_down",
+      "confidence": 0.542,
+      "raw_confidence": 0.723,
+      "price": 0.003754,
+      "timestamp": "2026-12-29T22:57:43.779669+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
+    },
+    {
+      "coin": "MEME",
+      "signal": "kronos_forecast_down",
+      "confidence": 0.521,
+      "raw_confidence": 0.695,
+      "price": 0.0004,
+      "timestamp": "2026-12-29T22:57:43.806150+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
+    },
+    {
+      "coin": "ORDER",
+      "signal": "kronos_forecast_up",
+      "confidence": 0.564,
+      "raw_confidence": 0.752,
+      "price": 0.01627,
+      "timestamp": "2026-12-29T22:57:43.832485+00:00",
+      "outcome_24h": null,
+      "outcome_7d": null
     }
   ],
   "weights": {
@@ -25310,7 +25350,7 @@
     "whale_onchain": 0.5,
     "dex_listing": 0.5,
     "social_spike": 0.5,
-    "kronos_forecast_up": 0.3676,
+    "kronos_forecast_up": 0.3681,
     "whale_onchain_down": 0.5,
     "sentiment_shot": 0.5,
     "liquidity_depth": 0.5,
@@ -25334,7 +25374,7 @@
     "holder_healthy": 0.5,
     "news_bearish": 0.5,
     "oi_flush": 0.5,
-    "kronos_forecast_down": 0.3114,
+    "kronos_forecast_down": 0.3113,
     "advisor_watch": 0.5,
     "dev_activity_up": 0.5,
     "microcap_opportunity": 0.5,
@@ -25345,7 +25385,7 @@
     "strong_volume_ratio": 0.5,
     "meta_agent_trusted": 0.5
   },
-  "runs": 2529,
+  "runs": 2533,
   "accuracy_history": [
     {
       "weights": {
@@ -39653,6 +39693,63 @@
         "meta_agent_trusted": 0.5
       },
       "sample_size": 2334
+    },
+    {
+      "weights": {
+        "momentum": 0.5,
+        "news_event": 0.5,
+        "liquidity_health": 0.5,
+        "low_liquidity_risk": 0.5,
+        "sustainability": 0.5,
+        "active_addresses_fade": 0.5,
+        "trending_boost": 0.5,
+        "correlation_spike": 0.5,
+        "holder_concentration": 0.5,
+        "advisor_buy": 0.5,
+        "active_addresses_spike": 0.5,
+        "regime_neutral": 0.5,
+        "market_traction": 0.5,
+        "regime_risk_on": 0.5,
+        "funding_overheated": 0.5,
+        "whale_onchain": 0.5,
+        "dex_listing": 0.5,
+        "social_spike": 0.5,
+        "kronos_forecast_up": 0.3681,
+        "whale_onchain_down": 0.5,
+        "sentiment_shot": 0.5,
+        "liquidity_depth": 0.5,
+        "fresh_funding": 0.5,
+        "volume_depth": 0.5,
+        "dd_result": 0.5,
+        "whale_down": 0.5,
+        "news_bullish": 0.5,
+        "oi_buildup": 0.5,
+        "sentiment_bear": 0.5,
+        "pattern_bearish": 0.5,
+        "holder_red_flag": 0.5,
+        "price_move": 0.5,
+        "age_signal": 0.5,
+        "pattern_bullish": 0.5,
+        "advisor_hold": 0.5,
+        "age_survivorship": 0.5,
+        "funding_squeeze": 0.5,
+        "regime_risk_off": 0.5,
+        "advisor_avoid": 0.5,
+        "holder_healthy": 0.5,
+        "news_bearish": 0.5,
+        "oi_flush": 0.5,
+        "kronos_forecast_down": 0.3113,
+        "advisor_watch": 0.5,
+        "dev_activity_up": 0.5,
+        "microcap_opportunity": 0.5,
+        "correlation_dump": 0.5,
+        "meta_agent_deprioritized": 0.5,
+        "whale_up": 0.5,
+        "volume_spike": 0.5,
+        "strong_volume_ratio": 0.5,
+        "meta_agent_trusted": 0.5
+      },
+      "sample_size": 2334
     }
   ],
   "calibration": {
@@ -39750,7 +39847,7 @@
       "whale_onchain": 0.5,
       "dex_listing": 0.5,
       "social_spike": 0.5,
-      "kronos_forecast_up": 0.3676,
+      "kronos_forecast_up": 0.3681,
       "whale_onchain_down": 0.5,
       "sentiment_shot": 0.5,
       "liquidity_depth": 0.5,
@@ -39774,7 +39871,7 @@
       "holder_healthy": 0.5,
       "news_bearish": 0.5,
       "oi_flush": 0.5,
-      "kronos_forecast_down": 0.3114,
+      "kronos_forecast_down": 0.3113,
       "advisor_watch": 0.5,
       "dev_activity_up": 0.5,
       "microcap_opportunity": 0.5,
@@ -39842,9 +39939,9 @@
   },
   "agent_stats": {
     "unknown": {
-      "samples": 291922,
-      "wins": 67684,
-      "avg_return": -2.649,
+      "samples": 294256,
+      "wins": 68318,
+      "avg_return": -2.66,
       "win_rate": 0.232
     }
   },
@@ -39853,14 +39950,18 @@
       "requested": 30,
       "eligible": 25,
       "forecast": 25,
-      "signals": 9,
+      "signals": 4,
       "skipped": {
-        "no_candles": 5
+        "ticker_mismatch": 1,
+        "no_candles": 4
       },
-      "seconds": 170.7,
+      "seconds": 101.8,
       "model": "NeoQuasar/Kronos-small",
       "graded_now": 24,
-      "at": "2026-12-29T14:09:00.145509+00:00"
+      "mismatched": [
+        "SKYAI"
+      ],
+      "at": "2026-12-29T22:57:43.710849+00:00"
     }
   }
 }
