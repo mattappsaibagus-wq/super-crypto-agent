@@ -1,69 +1,12 @@
 {
- "generated_at": "2027-01-01T07:59:03+09:00",
+ "generated_at": "2027-01-01T13:19:05+09:00",
  "regime": "risk_off",
  "verdicts": [
   {
-   "coin": "ONDO",
-   "action": "WATCH",
-   "score": 0.161,
-   "base_bias": 0.266,
-   "signals": 2,
-   "dd": 0.77,
-   "pending_dd": false,
-   "in_portfolio": false,
-   "on_watchlist": false,
-   "reasons": [
-    "liquidity_health: mcap > $5M ($689.5M)",
-    "holder_concentration: liquidity spread across 25 pairs (top 24%)",
-    "volume_depth: healthy volume/mcap 0.10",
-    "shorts paying 81% APR while price +4.0% \u2014 squeeze setup (Hyperliquid)",
-    "Kronos 24h forecast +7.1% (7/8 paths agree, 10-90% range +0.8..+13.0%)"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "dd",
-    "derivatives",
-    "kronos"
-   ],
-   "evidence": [
-    {
-     "agent": "dd",
-     "signal": "dd_result",
-     "confidence": 0.77,
-     "bearish": false,
-     "reason": "liquidity_health: mcap > $5M ($689.5M)",
-     "timestamp": "2026-12-31T13:37:40.564694+00:00"
-    },
-    {
-     "agent": "derivatives",
-     "signal": "funding_squeeze",
-     "confidence": 0.634,
-     "bearish": false,
-     "reason": "shorts paying 81% APR while price +4.0% \u2014 squeeze setup (Hyperliquid)",
-     "timestamp": "2026-12-31T03:59:39.211060+00:00"
-    },
-    {
-     "agent": "kronos",
-     "signal": "kronos_forecast_up",
-     "confidence": 0.798,
-     "bearish": false,
-     "reason": "Kronos 24h forecast +7.1% (7/8 paths agree, 10-90% range +0.8..+13.0%)",
-     "timestamp": "2026-12-31T22:58:53.778638+00:00"
-    }
-   ],
-   "coingecko_id": null,
-   "ticker_conflict": null,
-   "risk_notes": [
-    "concurrent-buy cap (5) reached"
-   ]
-  },
-  {
    "coin": "XLM",
    "action": "WATCH",
-   "score": 0.158,
-   "base_bias": 0.264,
+   "score": 0.151,
+   "base_bias": 0.251,
    "signals": 1,
    "dd": 0.76,
    "pending_dd": false,
@@ -73,7 +16,7 @@
     "liquidity_health: mcap > $5M ($3926.5M)",
     "holder_concentration: liquidity spread across 20 pairs (top 21%)",
     "volume_depth: volume/mcap 0.020",
-    "Kronos 24h forecast +2.8% (7/8 paths agree, 10-90% range +0.0..+5.8%)"
+    "Kronos 24h forecast +1.6% (7/8 paths agree, 10-90% range +0.0..+3.6%)"
    ],
    "holder_red_flag": false,
    "regime": "risk_off",
@@ -94,10 +37,10 @@
     {
      "agent": "kronos",
      "signal": "kronos_forecast_up",
-     "confidence": 0.755,
+     "confidence": 0.718,
      "bearish": false,
-     "reason": "Kronos 24h forecast +2.8% (7/8 paths agree, 10-90% range +0.0..+5.8%)",
-     "timestamp": "2026-12-31T22:58:53.778645+00:00"
+     "reason": "Kronos 24h forecast +1.6% (7/8 paths agree, 10-90% range +0.0..+3.6%)",
+     "timestamp": "2027-01-01T04:18:53.808816+00:00"
     }
    ],
    "coingecko_id": null,
@@ -107,102 +50,47 @@
    ]
   },
   {
-   "coin": "ACU",
-   "action": "WATCH",
-   "score": 0.154,
-   "base_bias": 0.36,
-   "signals": 1,
-   "dd": 0.35,
-   "pending_dd": false,
-   "in_portfolio": false,
-   "on_watchlist": false,
-   "reasons": [
-    "active addresses 6.0x 2-week median (Santiment)",
-    "liquidity_health: not fully indexed \u2014 liquidity unverified",
-    "holder_concentration: liquidity concentrated (99% in top pair)",
-    "volume_depth: no price \u2014 volume depth unknown"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "dd",
-    "santiment"
-   ],
-   "evidence": [
-    {
-     "agent": "santiment",
-     "signal": "active_addresses_spike",
-     "confidence": 0.8,
-     "bearish": false,
-     "reason": "active addresses 6.0x 2-week median (Santiment)",
-     "timestamp": "2026-12-31T22:53:55.735980+00:00"
-    },
-    {
-     "agent": "dd",
-     "signal": "dd_result",
-     "confidence": 0.35,
-     "bearish": false,
-     "reason": "liquidity_health: not fully indexed \u2014 liquidity unverified",
-     "timestamp": "2026-12-31T04:02:27.818964+00:00"
-    }
-   ],
-   "coingecko_id": null,
-   "ticker_conflict": null,
-   "risk_notes": []
-  },
-  {
-   "coin": "TAO",
+   "coin": "PUMP",
    "action": "HOLD",
-   "score": 0.146,
-   "base_bias": 0.231,
-   "signals": 2,
-   "dd": 0.84,
+   "score": 0.141,
+   "base_bias": 0.22,
+   "signals": 1,
+   "dd": 0.86,
    "pending_dd": false,
    "in_portfolio": false,
    "on_watchlist": false,
    "reasons": [
-    "liquidity_health: mcap > $5M ($1834.8M)",
-    "holder_concentration: liquidity spread across 25 pairs (top 38%)",
-    "volume_depth: healthy volume/mcap 0.11",
     "trending on CoinGecko right now",
-    "open interest +21% with price +2.4% since last scan (Hyperliquid)"
+    "liquidity_health: mcap > $5M ($1305.6M)",
+    "holder_concentration: liquidity spread across 25 pairs (top 43%)",
+    "volume_depth: healthy volume/mcap 0.15"
    ],
    "holder_red_flag": false,
    "regime": "risk_off",
    "suggested_size_pct": 0.0,
    "agents": [
     "dd",
-    "derivatives",
     "microcap"
    ],
    "evidence": [
-    {
-     "agent": "dd",
-     "signal": "dd_result",
-     "confidence": 0.84,
-     "bearish": false,
-     "reason": "liquidity_health: mcap > $5M ($1834.8M)",
-     "timestamp": "2026-12-31T13:37:40.564701+00:00"
-    },
     {
      "agent": "microcap",
      "signal": "microcap_opportunity",
      "confidence": 0.55,
      "bearish": false,
      "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T22:53:50.802926+00:00"
+     "timestamp": "2027-01-01T04:14:47.379217+00:00"
     },
     {
-     "agent": "derivatives",
-     "signal": "oi_buildup",
-     "confidence": 0.607,
+     "agent": "dd",
+     "signal": "dd_result",
+     "confidence": 0.86,
      "bearish": false,
-     "reason": "open interest +21% with price +2.4% since last scan (Hyperliquid)",
-     "timestamp": "2026-12-30T23:00:54.726486+00:00"
+     "reason": "liquidity_health: mcap > $5M ($1305.6M)",
+     "timestamp": "2026-12-31T13:37:40.564691+00:00"
     }
    ],
-   "coingecko_id": "bittensor",
+   "coingecko_id": "pump-fun",
    "ticker_conflict": null,
    "risk_notes": []
   },
@@ -252,20 +140,20 @@
    "risk_notes": []
   },
   {
-   "coin": "STRK",
+   "coin": "TAO",
    "action": "HOLD",
-   "score": 0.135,
+   "score": 0.139,
    "base_bias": 0.22,
    "signals": 1,
-   "dd": 0.79,
+   "dd": 0.84,
    "pending_dd": false,
    "in_portfolio": false,
    "on_watchlist": false,
    "reasons": [
-    "trending on CoinGecko right now",
-    "liquidity_health: mcap > $5M ($662.0M)",
-    "holder_concentration: moderate liquidity spread (25 pairs, top 81%)",
-    "volume_depth: healthy volume/mcap 0.61"
+    "liquidity_health: mcap > $5M ($1834.8M)",
+    "holder_concentration: liquidity spread across 25 pairs (top 38%)",
+    "volume_depth: healthy volume/mcap 0.11",
+    "trending on CoinGecko right now"
    ],
    "holder_red_flag": false,
    "regime": "risk_off",
@@ -276,23 +164,23 @@
    ],
    "evidence": [
     {
+     "agent": "dd",
+     "signal": "dd_result",
+     "confidence": 0.84,
+     "bearish": false,
+     "reason": "liquidity_health: mcap > $5M ($1834.8M)",
+     "timestamp": "2026-12-31T13:37:40.564701+00:00"
+    },
+    {
      "agent": "microcap",
      "signal": "microcap_opportunity",
      "confidence": 0.55,
      "bearish": false,
      "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T22:53:50.802941+00:00"
-    },
-    {
-     "agent": "dd",
-     "signal": "dd_result",
-     "confidence": 0.79,
-     "bearish": false,
-     "reason": "liquidity_health: mcap > $5M ($662.0M)",
-     "timestamp": "2026-12-31T13:37:40.564679+00:00"
+     "timestamp": "2027-01-01T04:14:47.379213+00:00"
     }
    ],
-   "coingecko_id": "starknet",
+   "coingecko_id": "bittensor",
    "ticker_conflict": null,
    "risk_notes": []
   },
@@ -334,7 +222,7 @@
      "confidence": 0.55,
      "bearish": false,
      "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-30T23:00:51.698497+00:00"
+     "timestamp": "2027-01-01T04:14:47.379235+00:00"
     }
    ],
    "coingecko_id": "ripple",
@@ -342,69 +230,71 @@
    "risk_notes": []
   },
   {
-   "coin": "SKYAI",
+   "coin": "ACU",
    "action": "WATCH",
-   "score": 0.094,
-   "base_bias": 0.22,
+   "score": 0.125,
+   "base_bias": 0.293,
    "signals": 1,
    "dd": 0.35,
    "pending_dd": false,
    "in_portfolio": false,
    "on_watchlist": false,
    "reasons": [
+    "active addresses 3.0x 2-week median (Santiment)",
     "liquidity_health: not fully indexed \u2014 liquidity unverified",
-    "holder_concentration: liquidity concentrated (96% in top pair)",
-    "volume_depth: no price \u2014 volume depth unknown",
-    "trending on CoinGecko right now"
+    "holder_concentration: liquidity concentrated (99% in top pair)",
+    "volume_depth: no price \u2014 volume depth unknown"
    ],
    "holder_red_flag": false,
    "regime": "risk_off",
    "suggested_size_pct": 0.0,
    "agents": [
     "dd",
-    "microcap"
+    "santiment"
    ],
    "evidence": [
+    {
+     "agent": "santiment",
+     "signal": "active_addresses_spike",
+     "confidence": 0.652,
+     "bearish": false,
+     "reason": "active addresses 3.0x 2-week median (Santiment)",
+     "timestamp": "2027-01-01T04:14:53.366975+00:00"
+    },
     {
      "agent": "dd",
      "signal": "dd_result",
      "confidence": 0.35,
      "bearish": false,
      "reason": "liquidity_health: not fully indexed \u2014 liquidity unverified",
-     "timestamp": "2026-12-30T03:58:20.788839+00:00"
-    },
-    {
-     "agent": "microcap",
-     "signal": "microcap_opportunity",
-     "confidence": 0.55,
-     "bearish": false,
-     "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-30T23:00:51.698491+00:00"
+     "timestamp": "2026-12-31T04:02:27.818964+00:00"
     }
    ],
-   "coingecko_id": "skyai",
+   "coingecko_id": null,
    "ticker_conflict": null,
    "risk_notes": []
   },
   {
    "coin": "MINA",
    "action": "WATCH",
-   "score": 0.076,
-   "base_bias": 0.31,
-   "signals": 2,
+   "score": 0.07,
+   "base_bias": 0.286,
+   "signals": 3,
    "dd": null,
    "pending_dd": true,
    "in_portfolio": false,
    "on_watchlist": false,
    "reasons": [
-    "shorts paying 580% APR while price +17.6% \u2014 squeeze setup (Hyperliquid)",
-    "open interest +50% with price +20.2% since last scan (Hyperliquid)"
+    "shorts paying 904% APR while price +12.8% \u2014 squeeze setup (Hyperliquid)",
+    "open interest +50% with price +20.2% since last scan (Hyperliquid)",
+    "Kronos 24h forecast +3.8% (6/8 paths agree, 10-90% range -1.5..+6.9%)"
    ],
    "holder_red_flag": false,
    "regime": "risk_off",
    "suggested_size_pct": 0.0,
    "agents": [
-    "derivatives"
+    "derivatives",
+    "kronos"
    ],
    "evidence": [
     {
@@ -412,8 +302,8 @@
      "signal": "funding_squeeze",
      "confidence": 0.8,
      "bearish": false,
-     "reason": "shorts paying 580% APR while price +17.6% \u2014 squeeze setup (Hyperliquid)",
-     "timestamp": "2026-12-31T22:53:53.982569+00:00"
+     "reason": "shorts paying 904% APR while price +12.8% \u2014 squeeze setup (Hyperliquid)",
+     "timestamp": "2027-01-01T04:14:50.665203+00:00"
     },
     {
      "agent": "derivatives",
@@ -422,6 +312,87 @@
      "bearish": false,
      "reason": "open interest +50% with price +20.2% since last scan (Hyperliquid)",
      "timestamp": "2026-12-31T13:33:58.260648+00:00"
+    },
+    {
+     "agent": "kronos",
+     "signal": "kronos_forecast_up",
+     "confidence": 0.677,
+     "bearish": false,
+     "reason": "Kronos 24h forecast +3.8% (6/8 paths agree, 10-90% range -1.5..+6.9%)",
+     "timestamp": "2027-01-01T04:18:53.808810+00:00"
+    }
+   ],
+   "coingecko_id": null,
+   "ticker_conflict": null,
+   "risk_notes": []
+  },
+  {
+   "coin": "BANANA",
+   "action": "HOLD",
+   "score": 0.067,
+   "base_bias": 0.149,
+   "signals": 4,
+   "dd": 0.41,
+   "pending_dd": false,
+   "in_portfolio": false,
+   "on_watchlist": false,
+   "reasons": [
+    "shorts paying 122% APR while price +33.0% \u2014 squeeze setup (Hyperliquid)",
+    "active addresses 6.4x 2-week median (Santiment)",
+    "liquidity_health: not fully indexed \u2014 liquidity unverified",
+    "holder_concentration: moderate liquidity spread (24 pairs, top 78%)",
+    "volume_depth: no price \u2014 volume depth unknown",
+    "open interest +21% with price +15.1% since last scan (Hyperliquid)"
+   ],
+   "holder_red_flag": false,
+   "regime": "risk_off",
+   "suggested_size_pct": 0.0,
+   "agents": [
+    "dd",
+    "derivatives",
+    "kronos",
+    "santiment"
+   ],
+   "evidence": [
+    {
+     "agent": "derivatives",
+     "signal": "funding_squeeze",
+     "confidence": 0.727,
+     "bearish": false,
+     "reason": "shorts paying 122% APR while price +33.0% \u2014 squeeze setup (Hyperliquid)",
+     "timestamp": "2027-01-01T04:14:50.665214+00:00"
+    },
+    {
+     "agent": "santiment",
+     "signal": "active_addresses_spike",
+     "confidence": 0.8,
+     "bearish": false,
+     "reason": "active addresses 6.4x 2-week median (Santiment)",
+     "timestamp": "2027-01-01T04:14:53.366966+00:00"
+    },
+    {
+     "agent": "dd",
+     "signal": "dd_result",
+     "confidence": 0.41,
+     "bearish": false,
+     "reason": "liquidity_health: not fully indexed \u2014 liquidity unverified",
+     "timestamp": "2026-12-31T13:37:40.564703+00:00"
+    },
+    {
+     "agent": "derivatives",
+     "signal": "oi_buildup",
+     "confidence": 0.603,
+     "bearish": false,
+     "reason": "open interest +21% with price +15.1% since last scan (Hyperliquid)",
+     "timestamp": "2027-01-01T04:14:50.665217+00:00"
+    },
+    {
+     "agent": "kronos",
+     "signal": "kronos_forecast_down",
+     "confidence": 0.85,
+     "bearish": true,
+     "reason": "Kronos 24h forecast -10.1% (8/8 paths agree, 10-90% range -13.2..-5.9%)",
+     "timestamp": "2027-01-01T04:18:53.808792+00:00"
     }
    ],
    "coingecko_id": null,
@@ -455,7 +426,7 @@
      "confidence": 0.65,
      "bearish": false,
      "reason": "listed 6d ago on uniswap",
-     "timestamp": "2026-12-31T22:53:50.802949+00:00"
+     "timestamp": "2027-01-01T04:14:47.379241+00:00"
     }
    ],
    "coingecko_id": null,
@@ -473,7 +444,7 @@
    "in_portfolio": false,
    "on_watchlist": false,
    "reasons": [
-    "listed 1d ago on pumpswap",
+    "listed 2d ago on meteora",
     "small FDV"
    ],
    "holder_red_flag": false,
@@ -488,118 +459,8 @@
      "signal": "microcap_opportunity",
      "confidence": 0.65,
      "bearish": false,
-     "reason": "listed 1d ago on pumpswap",
-     "timestamp": "2026-12-30T23:00:51.698499+00:00"
-    }
-   ],
-   "coingecko_id": null,
-   "ticker_conflict": null,
-   "risk_notes": []
-  },
-  {
-   "coin": "ORDER",
-   "action": "HOLD",
-   "score": 0.061,
-   "base_bias": 0.125,
-   "signals": 1,
-   "dd": 0.49,
-   "pending_dd": false,
-   "in_portfolio": false,
-   "on_watchlist": false,
-   "reasons": [
-    "liquidity_health: not fully indexed \u2014 liquidity unverified",
-    "holder_concentration: liquidity spread across 19 pairs (top 36%)",
-    "volume_depth: no price \u2014 volume depth unknown",
-    "Unknown round undisclosed (Dec 2026)"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "dd",
-    "fundraising"
-   ],
-   "evidence": [
-    {
-     "agent": "dd",
-     "signal": "dd_result",
-     "confidence": 0.49,
-     "bearish": false,
-     "reason": "liquidity_health: not fully indexed \u2014 liquidity unverified",
-     "timestamp": "2026-12-29T22:58:07.637024+00:00"
-    },
-    {
-     "agent": "fundraising",
-     "signal": "fresh_funding",
-     "confidence": 0.5,
-     "bearish": false,
-     "reason": "Unknown round undisclosed (Dec 2026)",
-     "timestamp": "2026-12-31T22:53:55.199908+00:00"
-    }
-   ],
-   "coingecko_id": null,
-   "ticker_conflict": null,
-   "risk_notes": []
-  },
-  {
-   "coin": "BANANA",
-   "action": "HOLD",
-   "score": 0.058,
-   "base_bias": 0.128,
-   "signals": 3,
-   "dd": 0.41,
-   "pending_dd": false,
-   "in_portfolio": false,
-   "on_watchlist": false,
-   "reasons": [
-    "shorts paying 1781% APR while price +14.2% \u2014 squeeze setup (Hyperliquid)",
-    "active addresses 9.8x 2-week median (Santiment)",
-    "liquidity_health: not fully indexed \u2014 liquidity unverified",
-    "holder_concentration: moderate liquidity spread (24 pairs, top 78%)",
-    "volume_depth: no price \u2014 volume depth unknown",
-    "Kronos 24h forecast -9.2% (8/8 paths agree, 10-90% range -15.1..-3.0%)"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "dd",
-    "derivatives",
-    "kronos",
-    "santiment"
-   ],
-   "evidence": [
-    {
-     "agent": "derivatives",
-     "signal": "funding_squeeze",
-     "confidence": 0.8,
-     "bearish": false,
-     "reason": "shorts paying 1781% APR while price +14.2% \u2014 squeeze setup (Hyperliquid)",
-     "timestamp": "2026-12-31T22:53:53.982556+00:00"
-    },
-    {
-     "agent": "santiment",
-     "signal": "active_addresses_spike",
-     "confidence": 0.8,
-     "bearish": false,
-     "reason": "active addresses 9.8x 2-week median (Santiment)",
-     "timestamp": "2026-12-31T22:53:55.735967+00:00"
-    },
-    {
-     "agent": "dd",
-     "signal": "dd_result",
-     "confidence": 0.41,
-     "bearish": false,
-     "reason": "liquidity_health: not fully indexed \u2014 liquidity unverified",
-     "timestamp": "2026-12-31T13:37:40.564703+00:00"
-    },
-    {
-     "agent": "kronos",
-     "signal": "kronos_forecast_down",
-     "confidence": 0.85,
-     "bearish": true,
-     "reason": "Kronos 24h forecast -9.2% (8/8 paths agree, 10-90% range -15.1..-3.0%)",
-     "timestamp": "2026-12-31T22:58:53.778619+00:00"
+     "reason": "listed 2d ago on meteora",
+     "timestamp": "2027-01-01T04:14:47.379239+00:00"
     }
    ],
    "coingecko_id": null,
@@ -632,43 +493,10 @@
      "confidence": 0.55,
      "bearish": false,
      "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T22:53:50.802924+00:00"
+     "timestamp": "2027-01-01T04:14:47.379227+00:00"
     }
    ],
    "coingecko_id": "bitcoin",
-   "ticker_conflict": null,
-   "risk_notes": []
-  },
-  {
-   "coin": "ETH",
-   "action": "WATCH",
-   "score": 0.054,
-   "base_bias": 0.22,
-   "signals": 1,
-   "dd": null,
-   "pending_dd": true,
-   "in_portfolio": true,
-   "on_watchlist": false,
-   "reasons": [
-    "trending on CoinGecko right now"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "microcap"
-   ],
-   "evidence": [
-    {
-     "agent": "microcap",
-     "signal": "microcap_opportunity",
-     "confidence": 0.55,
-     "bearish": false,
-     "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T03:59:36.061365+00:00"
-    }
-   ],
-   "coingecko_id": "ethereum",
    "ticker_conflict": null,
    "risk_notes": []
   },
@@ -698,7 +526,7 @@
      "confidence": 0.55,
      "bearish": false,
      "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T22:53:50.802929+00:00"
+     "timestamp": "2027-01-01T04:14:47.379203+00:00"
     }
    ],
    "coingecko_id": "magma-finance",
@@ -731,7 +559,7 @@
      "confidence": 0.55,
      "bearish": false,
      "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T13:33:54.963205+00:00"
+     "timestamp": "2027-01-01T04:14:47.379236+00:00"
     }
    ],
    "coingecko_id": "venice-token",
@@ -768,39 +596,6 @@
     }
    ],
    "coingecko_id": "near",
-   "ticker_conflict": null,
-   "risk_notes": []
-  },
-  {
-   "coin": "ENJ",
-   "action": "WATCH",
-   "score": 0.054,
-   "base_bias": 0.22,
-   "signals": 1,
-   "dd": null,
-   "pending_dd": true,
-   "in_portfolio": false,
-   "on_watchlist": false,
-   "reasons": [
-    "trending on CoinGecko right now"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "microcap"
-   ],
-   "evidence": [
-    {
-     "agent": "microcap",
-     "signal": "microcap_opportunity",
-     "confidence": 0.55,
-     "bearish": false,
-     "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-30T23:00:51.698479+00:00"
-    }
-   ],
-   "coingecko_id": "enjincoin",
    "ticker_conflict": null,
    "risk_notes": []
   },
@@ -871,105 +666,6 @@
    "risk_notes": []
   },
   {
-   "coin": "ALGO",
-   "action": "WATCH",
-   "score": 0.054,
-   "base_bias": 0.22,
-   "signals": 1,
-   "dd": null,
-   "pending_dd": true,
-   "in_portfolio": false,
-   "on_watchlist": false,
-   "reasons": [
-    "trending on CoinGecko right now"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "microcap"
-   ],
-   "evidence": [
-    {
-     "agent": "microcap",
-     "signal": "microcap_opportunity",
-     "confidence": 0.55,
-     "bearish": false,
-     "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-30T23:00:51.698498+00:00"
-    }
-   ],
-   "coingecko_id": "algorand",
-   "ticker_conflict": null,
-   "risk_notes": []
-  },
-  {
-   "coin": "HBAR",
-   "action": "WATCH",
-   "score": 0.054,
-   "base_bias": 0.22,
-   "signals": 1,
-   "dd": null,
-   "pending_dd": true,
-   "in_portfolio": false,
-   "on_watchlist": false,
-   "reasons": [
-    "trending on CoinGecko right now"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "microcap"
-   ],
-   "evidence": [
-    {
-     "agent": "microcap",
-     "signal": "microcap_opportunity",
-     "confidence": 0.55,
-     "bearish": false,
-     "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T03:59:36.061361+00:00"
-    }
-   ],
-   "coingecko_id": "hedera-hashgraph",
-   "ticker_conflict": null,
-   "risk_notes": []
-  },
-  {
-   "coin": "RENDER",
-   "action": "WATCH",
-   "score": 0.054,
-   "base_bias": 0.22,
-   "signals": 1,
-   "dd": null,
-   "pending_dd": true,
-   "in_portfolio": false,
-   "on_watchlist": false,
-   "reasons": [
-    "trending on CoinGecko right now"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "microcap"
-   ],
-   "evidence": [
-    {
-     "agent": "microcap",
-     "signal": "microcap_opportunity",
-     "confidence": 0.55,
-     "bearish": false,
-     "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T03:59:36.061363+00:00"
-    }
-   ],
-   "coingecko_id": "render-token",
-   "ticker_conflict": null,
-   "risk_notes": []
-  },
-  {
    "coin": "SOL",
    "action": "WATCH",
    "score": 0.054,
@@ -995,43 +691,10 @@
      "confidence": 0.55,
      "bearish": false,
      "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T22:53:50.802918+00:00"
+     "timestamp": "2027-01-01T04:14:47.379219+00:00"
     }
    ],
    "coingecko_id": "solana",
-   "ticker_conflict": null,
-   "risk_notes": []
-  },
-  {
-   "coin": "ENA",
-   "action": "WATCH",
-   "score": 0.054,
-   "base_bias": 0.22,
-   "signals": 1,
-   "dd": null,
-   "pending_dd": true,
-   "in_portfolio": false,
-   "on_watchlist": false,
-   "reasons": [
-    "trending on CoinGecko right now"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "microcap"
-   ],
-   "evidence": [
-    {
-     "agent": "microcap",
-     "signal": "microcap_opportunity",
-     "confidence": 0.55,
-     "bearish": false,
-     "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T03:59:36.061372+00:00"
-    }
-   ],
-   "coingecko_id": "ethena",
    "ticker_conflict": null,
    "risk_notes": []
   },
@@ -1292,7 +955,7 @@
      "confidence": 0.55,
      "bearish": false,
      "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T22:53:50.802937+00:00"
+     "timestamp": "2027-01-01T04:14:47.379225+00:00"
     }
    ],
    "coingecko_id": "avalanche-2",
@@ -1366,6 +1029,138 @@
    "risk_notes": []
   },
   {
+   "coin": "LUNC",
+   "action": "WATCH",
+   "score": 0.054,
+   "base_bias": 0.22,
+   "signals": 1,
+   "dd": null,
+   "pending_dd": true,
+   "in_portfolio": false,
+   "on_watchlist": false,
+   "reasons": [
+    "trending on CoinGecko right now"
+   ],
+   "holder_red_flag": false,
+   "regime": "risk_off",
+   "suggested_size_pct": 0.0,
+   "agents": [
+    "microcap"
+   ],
+   "evidence": [
+    {
+     "agent": "microcap",
+     "signal": "microcap_opportunity",
+     "confidence": 0.55,
+     "bearish": false,
+     "reason": "trending on CoinGecko right now",
+     "timestamp": "2027-01-01T04:14:47.379222+00:00"
+    }
+   ],
+   "coingecko_id": "terra-luna",
+   "ticker_conflict": null,
+   "risk_notes": []
+  },
+  {
+   "coin": "ENA",
+   "action": "WATCH",
+   "score": 0.054,
+   "base_bias": 0.22,
+   "signals": 1,
+   "dd": null,
+   "pending_dd": true,
+   "in_portfolio": false,
+   "on_watchlist": false,
+   "reasons": [
+    "trending on CoinGecko right now"
+   ],
+   "holder_red_flag": false,
+   "regime": "risk_off",
+   "suggested_size_pct": 0.0,
+   "agents": [
+    "microcap"
+   ],
+   "evidence": [
+    {
+     "agent": "microcap",
+     "signal": "microcap_opportunity",
+     "confidence": 0.55,
+     "bearish": false,
+     "reason": "trending on CoinGecko right now",
+     "timestamp": "2027-01-01T04:14:47.379231+00:00"
+    }
+   ],
+   "coingecko_id": "ethena",
+   "ticker_conflict": null,
+   "risk_notes": []
+  },
+  {
+   "coin": "ORBIO",
+   "action": "WATCH",
+   "score": 0.054,
+   "base_bias": 0.22,
+   "signals": 1,
+   "dd": null,
+   "pending_dd": true,
+   "in_portfolio": false,
+   "on_watchlist": false,
+   "reasons": [
+    "trending on CoinGecko right now"
+   ],
+   "holder_red_flag": false,
+   "regime": "risk_off",
+   "suggested_size_pct": 0.0,
+   "agents": [
+    "microcap"
+   ],
+   "evidence": [
+    {
+     "agent": "microcap",
+     "signal": "microcap_opportunity",
+     "confidence": 0.55,
+     "bearish": false,
+     "reason": "trending on CoinGecko right now",
+     "timestamp": "2027-01-01T04:14:47.379237+00:00"
+    }
+   ],
+   "coingecko_id": "orbio-so",
+   "ticker_conflict": null,
+   "risk_notes": []
+  },
+  {
+   "coin": "ZRO",
+   "action": "WATCH",
+   "score": 0.053,
+   "base_bias": 0.215,
+   "signals": 1,
+   "dd": null,
+   "pending_dd": true,
+   "in_portfolio": false,
+   "on_watchlist": false,
+   "reasons": [
+    "dev activity 2.1x its 3-week pace (Santiment)"
+   ],
+   "holder_red_flag": false,
+   "regime": "risk_off",
+   "suggested_size_pct": 0.0,
+   "agents": [
+    "santiment"
+   ],
+   "evidence": [
+    {
+     "agent": "santiment",
+     "signal": "dev_activity_up",
+     "confidence": 0.613,
+     "bearish": false,
+     "reason": "dev activity 2.1x its 3-week pace (Santiment)",
+     "timestamp": "2026-12-31T22:53:55.735977+00:00"
+    }
+   ],
+   "coingecko_id": null,
+   "ticker_conflict": null,
+   "risk_notes": []
+  },
+  {
    "coin": "JPYC",
    "action": "WATCH",
    "score": 0.031,
@@ -1391,7 +1186,7 @@
      "confidence": 0.5,
      "bearish": false,
      "reason": "Series B round undisclosed (Dec 2026) \u2014 investors: Pegasus Tech Ventures",
-     "timestamp": "2026-12-31T22:53:55.199895+00:00"
+     "timestamp": "2027-01-01T04:14:51.946385+00:00"
     }
    ],
    "coingecko_id": null,
@@ -1401,17 +1196,17 @@
   {
    "coin": "CC",
    "action": "WATCH",
-   "score": 0.018,
-   "base_bias": 0.073,
+   "score": 0.023,
+   "base_bias": 0.095,
    "signals": 3,
    "dd": null,
    "pending_dd": true,
    "in_portfolio": false,
    "on_watchlist": false,
    "reasons": [
-    "trending on CoinGecko right now",
     "shorts paying 128% APR while price +8.1% \u2014 squeeze setup (Hyperliquid)",
-    "Kronos 24h forecast -7.9% (8/8 paths agree, 10-90% range -10.3..-5.5%)"
+    "trending on CoinGecko right now",
+    "Kronos 24h forecast -2.9% (6/8 paths agree, 10-90% range -5.7..+1.2%)"
    ],
    "holder_red_flag": false,
    "regime": "risk_off",
@@ -1423,14 +1218,6 @@
    ],
    "evidence": [
     {
-     "agent": "microcap",
-     "signal": "microcap_opportunity",
-     "confidence": 0.55,
-     "bearish": false,
-     "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-30T23:00:51.698486+00:00"
-    },
-    {
      "agent": "derivatives",
      "signal": "funding_squeeze",
      "confidence": 0.742,
@@ -1439,12 +1226,20 @@
      "timestamp": "2026-12-31T22:53:53.982575+00:00"
     },
     {
+     "agent": "microcap",
+     "signal": "microcap_opportunity",
+     "confidence": 0.55,
+     "bearish": false,
+     "reason": "trending on CoinGecko right now",
+     "timestamp": "2027-01-01T04:14:47.379216+00:00"
+    },
+    {
      "agent": "kronos",
      "signal": "kronos_forecast_down",
-     "confidence": 0.85,
+     "confidence": 0.661,
      "bearish": true,
-     "reason": "Kronos 24h forecast -7.9% (8/8 paths agree, 10-90% range -10.3..-5.5%)",
-     "timestamp": "2026-12-31T22:58:53.778640+00:00"
+     "reason": "Kronos 24h forecast -2.9% (6/8 paths agree, 10-90% range -5.7..+1.2%)",
+     "timestamp": "2027-01-01T04:18:53.808812+00:00"
     }
    ],
    "coingecko_id": "canton-network",
@@ -1454,8 +1249,8 @@
   {
    "coin": "INIT",
    "action": "WATCH",
-   "score": 0.017,
-   "base_bias": 0.037,
+   "score": 0.022,
+   "base_bias": 0.048,
    "signals": 2,
    "dd": 0.41,
    "pending_dd": false,
@@ -1466,7 +1261,7 @@
     "liquidity_health: not fully indexed \u2014 liquidity unverified",
     "holder_concentration: moderate liquidity spread (4 pairs, top 79%)",
     "volume_depth: no price \u2014 volume depth unknown",
-    "Kronos 24h forecast -3.4% (7/8 paths agree, 10-90% range -6.8..-0.2%)"
+    "Kronos 24h forecast -4.4% (6/8 paths agree, 10-90% range -8.7..+0.4%)"
    ],
    "holder_red_flag": false,
    "regime": "risk_off",
@@ -1496,108 +1291,10 @@
     {
      "agent": "kronos",
      "signal": "kronos_forecast_down",
-     "confidence": 0.702,
+     "confidence": 0.638,
      "bearish": true,
-     "reason": "Kronos 24h forecast -3.4% (7/8 paths agree, 10-90% range -6.8..-0.2%)",
-     "timestamp": "2026-12-31T22:58:53.778642+00:00"
-    }
-   ],
-   "coingecko_id": null,
-   "ticker_conflict": null,
-   "risk_notes": []
-  },
-  {
-   "coin": "MOVE",
-   "action": "WATCH",
-   "score": 0.008,
-   "base_bias": 0.018,
-   "signals": 2,
-   "dd": 0.35,
-   "pending_dd": false,
-   "in_portfolio": false,
-   "on_watchlist": false,
-   "reasons": [
-    "liquidity_health: not fully indexed \u2014 liquidity unverified",
-    "holder_concentration: liquidity concentrated (100% in top pair)",
-    "volume_depth: no price \u2014 volume depth unknown",
-    "active addresses 2.2x 2-week median (Santiment)",
-    "Kronos 24h forecast -2.1% (6/8 paths agree, 10-90% range -4.4..+0.6%)"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "dd",
-    "kronos",
-    "santiment"
-   ],
-   "evidence": [
-    {
-     "agent": "dd",
-     "signal": "dd_result",
-     "confidence": 0.35,
-     "bearish": false,
-     "reason": "liquidity_health: not fully indexed \u2014 liquidity unverified",
-     "timestamp": "2026-12-30T03:58:20.788837+00:00"
-    },
-    {
-     "agent": "santiment",
-     "signal": "active_addresses_spike",
-     "confidence": 0.57,
-     "bearish": false,
-     "reason": "active addresses 2.2x 2-week median (Santiment)",
-     "timestamp": "2026-12-30T23:00:55.781223+00:00"
-    },
-    {
-     "agent": "kronos",
-     "signal": "kronos_forecast_down",
-     "confidence": 0.63,
-     "bearish": true,
-     "reason": "Kronos 24h forecast -2.1% (6/8 paths agree, 10-90% range -4.4..+0.6%)",
-     "timestamp": "2026-12-31T22:58:53.778636+00:00"
-    }
-   ],
-   "coingecko_id": null,
-   "ticker_conflict": null,
-   "risk_notes": []
-  },
-  {
-   "coin": "ZRO",
-   "action": "WATCH",
-   "score": 0.002,
-   "base_bias": 0.009,
-   "signals": 2,
-   "dd": null,
-   "pending_dd": true,
-   "in_portfolio": false,
-   "on_watchlist": false,
-   "reasons": [
-    "longs paying 96% APR funding \u2014 crowded (Hyperliquid)",
-    "dev activity 2.1x its 3-week pace (Santiment)"
-   ],
-   "holder_red_flag": false,
-   "regime": "risk_off",
-   "suggested_size_pct": 0.0,
-   "agents": [
-    "derivatives",
-    "santiment"
-   ],
-   "evidence": [
-    {
-     "agent": "derivatives",
-     "signal": "funding_overheated",
-     "confidence": 0.56,
-     "bearish": true,
-     "reason": "longs paying 96% APR funding \u2014 crowded (Hyperliquid)",
-     "timestamp": "2026-12-30T23:00:54.726488+00:00"
-    },
-    {
-     "agent": "santiment",
-     "signal": "dev_activity_up",
-     "confidence": 0.613,
-     "bearish": false,
-     "reason": "dev activity 2.1x its 3-week pace (Santiment)",
-     "timestamp": "2026-12-31T22:53:55.735977+00:00"
+     "reason": "Kronos 24h forecast -4.4% (6/8 paths agree, 10-90% range -8.7..+0.4%)",
+     "timestamp": "2027-01-01T04:18:53.808809+00:00"
     }
    ],
    "coingecko_id": null,
@@ -1640,6 +1337,41 @@
    "risk_notes": []
   },
   {
+   "coin": "ONDO",
+   "action": "WATCH",
+   "score": 0.0,
+   "base_bias": 0.0,
+   "signals": 0,
+   "dd": 0.77,
+   "pending_dd": false,
+   "in_portfolio": false,
+   "on_watchlist": false,
+   "reasons": [
+    "liquidity_health: mcap > $5M ($689.5M)",
+    "holder_concentration: liquidity spread across 25 pairs (top 24%)",
+    "volume_depth: healthy volume/mcap 0.10"
+   ],
+   "holder_red_flag": false,
+   "regime": "risk_off",
+   "suggested_size_pct": 0.0,
+   "agents": [
+    "dd"
+   ],
+   "evidence": [
+    {
+     "agent": "dd",
+     "signal": "dd_result",
+     "confidence": 0.77,
+     "bearish": false,
+     "reason": "liquidity_health: mcap > $5M ($689.5M)",
+     "timestamp": "2026-12-31T13:37:40.564694+00:00"
+    }
+   ],
+   "coingecko_id": null,
+   "ticker_conflict": null,
+   "risk_notes": []
+  },
+  {
    "coin": "BIGTIME",
    "action": "WATCH",
    "score": 0.0,
@@ -1668,6 +1400,41 @@
      "bearish": false,
      "reason": "liquidity_health: mcap > $5M ($13.7M)",
      "timestamp": "2026-12-29T14:09:07.089121+00:00"
+    }
+   ],
+   "coingecko_id": null,
+   "ticker_conflict": null,
+   "risk_notes": []
+  },
+  {
+   "coin": "SKYAI",
+   "action": "WATCH",
+   "score": 0.0,
+   "base_bias": 0.0,
+   "signals": 0,
+   "dd": 0.35,
+   "pending_dd": false,
+   "in_portfolio": false,
+   "on_watchlist": false,
+   "reasons": [
+    "liquidity_health: not fully indexed \u2014 liquidity unverified",
+    "holder_concentration: liquidity concentrated (96% in top pair)",
+    "volume_depth: no price \u2014 volume depth unknown"
+   ],
+   "holder_red_flag": false,
+   "regime": "risk_off",
+   "suggested_size_pct": 0.0,
+   "agents": [
+    "dd"
+   ],
+   "evidence": [
+    {
+     "agent": "dd",
+     "signal": "dd_result",
+     "confidence": 0.35,
+     "bearish": false,
+     "reason": "liquidity_health: not fully indexed \u2014 liquidity unverified",
+     "timestamp": "2026-12-30T03:58:20.788839+00:00"
     }
    ],
    "coingecko_id": null,
@@ -1712,8 +1479,8 @@
   {
    "coin": "HYPE",
    "action": "AVOID",
-   "score": -0.005,
-   "base_bias": -0.021,
+   "score": -0.009,
+   "base_bias": -0.036,
    "signals": 2,
    "dd": null,
    "pending_dd": true,
@@ -1721,7 +1488,7 @@
    "on_watchlist": false,
    "reasons": [
     "trending on CoinGecko right now",
-    "Kronos 24h forecast -2.8% (7/8 paths agree, 10-90% range -5.3..-0.0%)"
+    "Kronos 24h forecast -3.2% (8/8 paths agree, 10-90% range -5.0..-0.9%)"
    ],
    "holder_red_flag": false,
    "regime": "risk_off",
@@ -1737,15 +1504,15 @@
      "confidence": 0.55,
      "bearish": false,
      "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T13:33:54.963219+00:00"
+     "timestamp": "2027-01-01T04:14:47.379229+00:00"
     },
     {
      "agent": "kronos",
      "signal": "kronos_forecast_down",
-     "confidence": 0.749,
+     "confidence": 0.836,
      "bearish": true,
-     "reason": "Kronos 24h forecast -2.8% (7/8 paths agree, 10-90% range -5.3..-0.0%)",
-     "timestamp": "2026-12-31T22:58:53.778643+00:00"
+     "reason": "Kronos 24h forecast -3.2% (8/8 paths agree, 10-90% range -5.0..-0.9%)",
+     "timestamp": "2027-01-01T04:18:53.808815+00:00"
     }
    ],
    "coingecko_id": "hyperliquid",
@@ -1755,8 +1522,8 @@
   {
    "coin": "ZEC",
    "action": "AVOID",
-   "score": -0.025,
-   "base_bias": -0.039,
+   "score": -0.014,
+   "base_bias": -0.022,
    "signals": 2,
    "dd": 0.84,
    "pending_dd": false,
@@ -1767,7 +1534,7 @@
     "liquidity_health: mcap > $5M ($18121.0M)",
     "holder_concentration: liquidity spread across 25 pairs (top 18%)",
     "volume_depth: healthy volume/mcap 0.07",
-    "Kronos 24h forecast -8.5% (8/8 paths agree, 10-90% range -12.6..-4.4%)"
+    "Kronos 24h forecast -5.5% (7/8 paths agree, 10-90% range -9.6..-1.1%)"
    ],
    "holder_red_flag": false,
    "regime": "risk_off",
@@ -1784,7 +1551,7 @@
      "confidence": 0.55,
      "bearish": false,
      "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T22:53:50.802943+00:00"
+     "timestamp": "2027-01-01T04:14:47.379232+00:00"
     },
     {
      "agent": "dd",
@@ -1797,10 +1564,10 @@
     {
      "agent": "kronos",
      "signal": "kronos_forecast_down",
-     "confidence": 0.85,
+     "confidence": 0.755,
      "bearish": true,
-     "reason": "Kronos 24h forecast -8.5% (8/8 paths agree, 10-90% range -12.6..-4.4%)",
-     "timestamp": "2026-12-31T22:58:53.778631+00:00"
+     "reason": "Kronos 24h forecast -5.5% (7/8 paths agree, 10-90% range -9.6..-1.1%)",
+     "timestamp": "2027-01-01T04:18:53.808805+00:00"
     }
    ],
    "coingecko_id": "zcash",
@@ -1808,21 +1575,21 @@
    "risk_notes": []
   },
   {
-   "coin": "PUMP",
+   "coin": "STRK",
    "action": "AVOID",
-   "score": -0.025,
-   "base_bias": -0.039,
+   "score": -0.016,
+   "base_bias": -0.026,
    "signals": 2,
-   "dd": 0.86,
+   "dd": 0.79,
    "pending_dd": false,
    "in_portfolio": false,
    "on_watchlist": false,
    "reasons": [
     "trending on CoinGecko right now",
-    "liquidity_health: mcap > $5M ($1305.6M)",
-    "holder_concentration: liquidity spread across 25 pairs (top 43%)",
-    "volume_depth: healthy volume/mcap 0.15",
-    "Kronos 24h forecast -6.9% (8/8 paths agree, 10-90% range -11.0..-3.2%)"
+    "liquidity_health: mcap > $5M ($662.0M)",
+    "holder_concentration: moderate liquidity spread (25 pairs, top 81%)",
+    "volume_depth: healthy volume/mcap 0.61",
+    "Kronos 24h forecast -4.3% (8/8 paths agree, 10-90% range -6.5..-1.5%)"
    ],
    "holder_red_flag": false,
    "regime": "risk_off",
@@ -1839,26 +1606,126 @@
      "confidence": 0.55,
      "bearish": false,
      "reason": "trending on CoinGecko right now",
-     "timestamp": "2026-12-31T22:53:50.802932+00:00"
+     "timestamp": "2027-01-01T04:14:47.379233+00:00"
     },
     {
      "agent": "dd",
      "signal": "dd_result",
-     "confidence": 0.86,
+     "confidence": 0.79,
      "bearish": false,
-     "reason": "liquidity_health: mcap > $5M ($1305.6M)",
-     "timestamp": "2026-12-31T13:37:40.564691+00:00"
+     "reason": "liquidity_health: mcap > $5M ($662.0M)",
+     "timestamp": "2026-12-31T13:37:40.564679+00:00"
     },
     {
      "agent": "kronos",
      "signal": "kronos_forecast_down",
-     "confidence": 0.85,
+     "confidence": 0.778,
      "bearish": true,
-     "reason": "Kronos 24h forecast -6.9% (8/8 paths agree, 10-90% range -11.0..-3.2%)",
-     "timestamp": "2026-12-31T22:58:53.778634+00:00"
+     "reason": "Kronos 24h forecast -4.3% (8/8 paths agree, 10-90% range -6.5..-1.5%)",
+     "timestamp": "2027-01-01T04:18:53.808802+00:00"
     }
    ],
-   "coingecko_id": "pump-fun",
+   "coingecko_id": "starknet",
+   "ticker_conflict": null,
+   "risk_notes": []
+  },
+  {
+   "coin": "ORDER",
+   "action": "AVOID",
+   "score": -0.039,
+   "base_bias": -0.081,
+   "signals": 2,
+   "dd": 0.49,
+   "pending_dd": false,
+   "in_portfolio": false,
+   "on_watchlist": false,
+   "reasons": [
+    "liquidity_health: not fully indexed \u2014 liquidity unverified",
+    "holder_concentration: liquidity spread across 19 pairs (top 36%)",
+    "volume_depth: no price \u2014 volume depth unknown",
+    "Unknown round undisclosed (Dec 2026)",
+    "Kronos 24h forecast -4.6% (8/8 paths agree, 10-90% range -6.7..-3.0%)"
+   ],
+   "holder_red_flag": false,
+   "regime": "risk_off",
+   "suggested_size_pct": 0.0,
+   "agents": [
+    "dd",
+    "fundraising",
+    "kronos"
+   ],
+   "evidence": [
+    {
+     "agent": "dd",
+     "signal": "dd_result",
+     "confidence": 0.49,
+     "bearish": false,
+     "reason": "liquidity_health: not fully indexed \u2014 liquidity unverified",
+     "timestamp": "2026-12-29T22:58:07.637024+00:00"
+    },
+    {
+     "agent": "fundraising",
+     "signal": "fresh_funding",
+     "confidence": 0.5,
+     "bearish": false,
+     "reason": "Unknown round undisclosed (Dec 2026)",
+     "timestamp": "2027-01-01T04:14:51.946397+00:00"
+    },
+    {
+     "agent": "kronos",
+     "signal": "kronos_forecast_down",
+     "confidence": 0.82,
+     "bearish": true,
+     "reason": "Kronos 24h forecast -4.6% (8/8 paths agree, 10-90% range -6.7..-3.0%)",
+     "timestamp": "2027-01-01T04:18:53.808807+00:00"
+    }
+   ],
+   "coingecko_id": null,
+   "ticker_conflict": null,
+   "risk_notes": []
+  },
+  {
+   "coin": "MOVE",
+   "action": "AVOID",
+   "score": -0.104,
+   "base_bias": -0.244,
+   "signals": 1,
+   "dd": 0.35,
+   "pending_dd": false,
+   "in_portfolio": false,
+   "on_watchlist": false,
+   "reasons": [
+    "liquidity_health: not fully indexed \u2014 liquidity unverified",
+    "holder_concentration: liquidity concentrated (100% in top pair)",
+    "volume_depth: no price \u2014 volume depth unknown",
+    "Kronos 24h forecast -1.7% (7/8 paths agree, 10-90% range -3.4..-0.3%)"
+   ],
+   "holder_red_flag": false,
+   "regime": "risk_off",
+   "suggested_size_pct": 0.0,
+   "agents": [
+    "dd",
+    "kronos"
+   ],
+   "evidence": [
+    {
+     "agent": "dd",
+     "signal": "dd_result",
+     "confidence": 0.35,
+     "bearish": false,
+     "reason": "liquidity_health: not fully indexed \u2014 liquidity unverified",
+     "timestamp": "2026-12-30T03:58:20.788837+00:00"
+    },
+    {
+     "agent": "kronos",
+     "signal": "kronos_forecast_down",
+     "confidence": 0.697,
+     "bearish": true,
+     "reason": "Kronos 24h forecast -1.7% (7/8 paths agree, 10-90% range -3.4..-0.3%)",
+     "timestamp": "2027-01-01T04:18:53.808814+00:00"
+    }
+   ],
+   "coingecko_id": null,
    "ticker_conflict": null,
    "risk_notes": []
   }
